@@ -1,0 +1,2427 @@
+[
+  {
+    "@id": "http://example.org/music-copyright#iswcCode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "International Standard Musical Work Code"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "ISWC code"
+      },
+      {
+        "@language": "ko",
+        "@value": "ISWC 코드"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#RnB",
+    "@type": [
+      "http://example.org/music-copyright#Genre"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "R&B"
+      },
+      {
+        "@language": "ko",
+        "@value": "알앤비"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/performer_bts",
+    "@type": [
+      "http://example.org/music-copyright#Performer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/fkmp"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "방탄소년단"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "BTS"
+      }
+    ],
+    "http://schema.org/member": [
+      {
+        "@value": "RM"
+      },
+      {
+        "@value": "Jin"
+      },
+      {
+        "@value": "SUGA"
+      },
+      {
+        "@value": "j-hope"
+      },
+      {
+        "@value": "Jimin"
+      },
+      {
+        "@value": "V"
+      },
+      {
+        "@value": "Jung Kook"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "방탄소년단"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rec_lilac_original",
+    "@type": [
+      "http://example.org/music-copyright#Recording"
+    ],
+    "http://example.org/music-copyright#duration": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#duration",
+        "@value": "PT3M34S"
+      }
+    ],
+    "http://example.org/music-copyright#hasPerformer": [
+      {
+        "@id": "http://example.org/music-copyright/data/performer_iu"
+      }
+    ],
+    "http://example.org/music-copyright#isrcCode": [
+      {
+        "@value": "KRA492100001"
+      }
+    ],
+    "http://example.org/music-copyright#recordingOf": [
+      {
+        "@id": "http://example.org/music-copyright/data/work_lilac"
+      }
+    ],
+    "http://example.org/music-copyright#releaseDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2021-03-25"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "라일락 (LILAC)"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#stageName",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#Performer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "stage name"
+      },
+      {
+        "@language": "ko",
+        "@value": "예명"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#title",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "title"
+      },
+      {
+        "@language": "ko",
+        "@value": "제목"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/creator_bang",
+    "@type": [
+      "http://example.org/music-copyright#Composer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/komca"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "방시혁"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "방시혁"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "방시혁"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#sharePercentage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The percentage share of copyright ownership"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "share percentage"
+      },
+      {
+        "@language": "ko",
+        "@value": "지분율"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rec_springday_original",
+    "@type": [
+      "http://example.org/music-copyright#Recording"
+    ],
+    "http://example.org/music-copyright#duration": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#duration",
+        "@value": "PT4M34S"
+      }
+    ],
+    "http://example.org/music-copyright#hasPerformer": [
+      {
+        "@id": "http://example.org/music-copyright/data/performer_bts"
+      }
+    ],
+    "http://example.org/music-copyright#isrcCode": [
+      {
+        "@value": "KRA491700001"
+      }
+    ],
+    "http://example.org/music-copyright#recordingOf": [
+      {
+        "@id": "http://example.org/music-copyright/data/work_springday"
+      }
+    ],
+    "http://example.org/music-copyright#releaseDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2017-02-13"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "봄날 (Spring Day)"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/work_celebrity",
+    "@type": [
+      "http://example.org/music-copyright#MusicalWork"
+    ],
+    "http://example.org/music-copyright#createdDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2021-01-27"
+      }
+    ],
+    "http://example.org/music-copyright#hasComposer": [
+      {
+        "@id": "http://example.org/music-copyright/data/creator_iu_composer"
+      },
+      {
+        "@id": "http://example.org/music-copyright/data/creator_jonghoon"
+      }
+    ],
+    "http://example.org/music-copyright#hasGenre": [
+      {
+        "@id": "http://example.org/music-copyright#KPop"
+      }
+    ],
+    "http://example.org/music-copyright#hasLicense": [
+      {
+        "@id": "http://example.org/music-copyright/data/license_streaming"
+      }
+    ],
+    "http://example.org/music-copyright#hasLyricist": [
+      {
+        "@id": "http://example.org/music-copyright/data/lyricist_iu"
+      }
+    ],
+    "http://example.org/music-copyright#hasRightsHolder": [
+      {
+        "@id": "http://example.org/music-copyright/data/rh_celebrity_1"
+      }
+    ],
+    "http://example.org/music-copyright#iswcCode": [
+      {
+        "@value": "T-456.789.012-3"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "Celebrity"
+      }
+    ],
+    "http://example.org/music-copyright#titleKorean": [
+      {
+        "@language": "ko",
+        "@value": "셀러브리티"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#Genre",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A category of musical composition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Genre"
+      },
+      {
+        "@language": "ko",
+        "@value": "장르"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#name",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:n4bd2ef38ab234296a7799f182f4f9124b1"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "name"
+      },
+      {
+        "@language": "ko",
+        "@value": "이름"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "_:n4bd2ef38ab234296a7799f182f4f9124b1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "http://example.org/music-copyright#Creator"
+          },
+          {
+            "@id": "http://example.org/music-copyright#Performer"
+          },
+          {
+            "@id": "http://example.org/music-copyright#Organization"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#titleKorean",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Korean title"
+      },
+      {
+        "@language": "ko",
+        "@value": "한글 제목"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://example.org/music-copyright#title"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rec_celebrity_original",
+    "@type": [
+      "http://example.org/music-copyright#Recording"
+    ],
+    "http://example.org/music-copyright#duration": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#duration",
+        "@value": "PT3M14S"
+      }
+    ],
+    "http://example.org/music-copyright#hasPerformer": [
+      {
+        "@id": "http://example.org/music-copyright/data/performer_iu"
+      }
+    ],
+    "http://example.org/music-copyright#isrcCode": [
+      {
+        "@value": "KRA492100002"
+      }
+    ],
+    "http://example.org/music-copyright#recordingOf": [
+      {
+        "@id": "http://example.org/music-copyright/data/work_celebrity"
+      }
+    ],
+    "http://example.org/music-copyright#releaseDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2021-01-27"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "Celebrity"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#hasCreator",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Relates a musical work to its creator"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has creator"
+      },
+      {
+        "@language": "ko",
+        "@value": "저작자"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#Creator"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/work_springday",
+    "@type": [
+      "http://example.org/music-copyright#MusicalWork"
+    ],
+    "http://example.org/music-copyright#createdDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2017-02-13"
+      }
+    ],
+    "http://example.org/music-copyright#hasComposer": [
+      {
+        "@id": "http://example.org/music-copyright/data/creator_bang"
+      },
+      {
+        "@id": "http://example.org/music-copyright/data/creator_pdogg"
+      }
+    ],
+    "http://example.org/music-copyright#hasGenre": [
+      {
+        "@id": "http://example.org/music-copyright#Ballad"
+      }
+    ],
+    "http://example.org/music-copyright#hasLicense": [
+      {
+        "@id": "http://example.org/music-copyright/data/license_streaming"
+      },
+      {
+        "@id": "http://example.org/music-copyright/data/license_broadcast"
+      }
+    ],
+    "http://example.org/music-copyright#hasLyricist": [
+      {
+        "@id": "http://example.org/music-copyright/data/lyricist_bang"
+      }
+    ],
+    "http://example.org/music-copyright#hasRightsHolder": [
+      {
+        "@id": "http://example.org/music-copyright/data/rh_springday_1"
+      }
+    ],
+    "http://example.org/music-copyright#iswcCode": [
+      {
+        "@value": "T-234.567.890-1"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "Spring Day"
+      }
+    ],
+    "http://example.org/music-copyright#titleKorean": [
+      {
+        "@language": "ko",
+        "@value": "봄날"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#Dance",
+    "@type": [
+      "http://example.org/music-copyright#Genre"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Dance"
+      },
+      {
+        "@language": "ko",
+        "@value": "댄스"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#licensedTo",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#License"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "licensed to"
+      },
+      {
+        "@language": "ko",
+        "@value": "라이선스 허여 대상"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#Organization"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/license_sync",
+    "@type": [
+      "http://example.org/music-copyright#License"
+    ],
+    "http://example.org/music-copyright#licenseType": [
+      {
+        "@value": "sync"
+      }
+    ],
+    "http://example.org/music-copyright#licensedTo": [
+      {
+        "@id": "http://example.org/music-copyright/data/license_sync_licensee"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "영상 동기화 라이선스"
+      }
+    ],
+    "http://example.org/music-copyright#royaltyRate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "0.1"
+      }
+    ],
+    "http://example.org/music-copyright#validFrom": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-03-01"
+      }
+    ],
+    "http://example.org/music-copyright#validUntil": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2025-02-28"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/fkmp",
+    "@type": [
+      "http://example.org/music-copyright#CopyrightCollectiveSociety"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "한국음악실연자연합회"
+      },
+      {
+        "@language": "en",
+        "@value": "Federation of Korean Music Performers"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "FKMP"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/creator_jonghoon",
+    "@type": [
+      "http://example.org/music-copyright#Composer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/komca"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "이종훈"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "이종훈"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "이종훈"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/work_nightletter",
+    "@type": [
+      "http://example.org/music-copyright#MusicalWork"
+    ],
+    "http://example.org/music-copyright#createdDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2017-03-24"
+      }
+    ],
+    "http://example.org/music-copyright#hasComposer": [
+      {
+        "@id": "http://example.org/music-copyright/data/creator_jehwi"
+      },
+      {
+        "@id": "http://example.org/music-copyright/data/creator_iu_composer"
+      }
+    ],
+    "http://example.org/music-copyright#hasGenre": [
+      {
+        "@id": "http://example.org/music-copyright#Ballad"
+      }
+    ],
+    "http://example.org/music-copyright#hasLicense": [
+      {
+        "@id": "http://example.org/music-copyright/data/license_streaming"
+      },
+      {
+        "@id": "http://example.org/music-copyright/data/license_broadcast"
+      }
+    ],
+    "http://example.org/music-copyright#hasLyricist": [
+      {
+        "@id": "http://example.org/music-copyright/data/lyricist_iu"
+      }
+    ],
+    "http://example.org/music-copyright#hasRightsHolder": [
+      {
+        "@id": "http://example.org/music-copyright/data/rh_nightletter_1"
+      }
+    ],
+    "http://example.org/music-copyright#iswcCode": [
+      {
+        "@value": "T-567.890.123-4"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "Through the Night"
+      }
+    ],
+    "http://example.org/music-copyright#titleKorean": [
+      {
+        "@language": "ko",
+        "@value": "밤편지"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#isCoverOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Indicates this recording is a cover of another recording"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#Recording"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "is cover of"
+      },
+      {
+        "@language": "ko",
+        "@value": "커버 원곡"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#Recording"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/creator_jehwi",
+    "@type": [
+      "http://example.org/music-copyright#Composer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/komca"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "제휘"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "제휘"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "제휘"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/work_lilac",
+    "@type": [
+      "http://example.org/music-copyright#MusicalWork"
+    ],
+    "http://example.org/music-copyright#createdDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2021-03-25"
+      }
+    ],
+    "http://example.org/music-copyright#hasComposer": [
+      {
+        "@id": "http://example.org/music-copyright/data/creator_iu_composer"
+      },
+      {
+        "@id": "http://example.org/music-copyright/data/creator_jonghoon"
+      }
+    ],
+    "http://example.org/music-copyright#hasGenre": [
+      {
+        "@id": "http://example.org/music-copyright#KPop"
+      }
+    ],
+    "http://example.org/music-copyright#hasLicense": [
+      {
+        "@id": "http://example.org/music-copyright/data/license_streaming"
+      }
+    ],
+    "http://example.org/music-copyright#hasLyricist": [
+      {
+        "@id": "http://example.org/music-copyright/data/lyricist_iu"
+      }
+    ],
+    "http://example.org/music-copyright#hasRightsHolder": [
+      {
+        "@id": "http://example.org/music-copyright/data/rh_lilac_1"
+      }
+    ],
+    "http://example.org/music-copyright#iswcCode": [
+      {
+        "@value": "T-345.678.901-2"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "LILAC"
+      }
+    ],
+    "http://example.org/music-copyright#titleKorean": [
+      {
+        "@language": "ko",
+        "@value": "라일락"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/lyricist_jessica",
+    "@type": [
+      "http://example.org/music-copyright#Lyricist"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "Jessica Agombar"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "Jessica Agombar"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Jessica Agombar"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rh_springday_1",
+    "@type": [
+      "http://example.org/music-copyright#RightsHolder"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@value": "Big Hit Music"
+      }
+    ],
+    "http://example.org/music-copyright#sharePercentage": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "100.0"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/license_broadcast_licensee",
+    "@type": [
+      "http://example.org/music-copyright#Organization"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@value": "KBS"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rec_springday_cover",
+    "@type": [
+      "http://example.org/music-copyright#Recording"
+    ],
+    "http://example.org/music-copyright#duration": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#duration",
+        "@value": "PT4M40S"
+      }
+    ],
+    "http://example.org/music-copyright#hasPerformer": [
+      {
+        "@id": "http://example.org/music-copyright/data/performer_taeyeon"
+      }
+    ],
+    "http://example.org/music-copyright#isCoverOf": [
+      {
+        "@id": "http://example.org/music-copyright/data/rec_springday_original"
+      }
+    ],
+    "http://example.org/music-copyright#isrcCode": [
+      {
+        "@value": "KRA492300001"
+      }
+    ],
+    "http://example.org/music-copyright#recordingOf": [
+      {
+        "@id": "http://example.org/music-copyright/data/work_springday"
+      }
+    ],
+    "http://example.org/music-copyright#releaseDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2023-02-13"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "봄날 (Cover)"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#recordingOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Relates a recording to its original musical work"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#Recording"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "recording of"
+      },
+      {
+        "@language": "ko",
+        "@value": "원곡"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#releaseDate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#Recording"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "release date"
+      },
+      {
+        "@language": "ko",
+        "@value": "발매일"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#hasLyricist",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has lyricist"
+      },
+      {
+        "@language": "ko",
+        "@value": "작사가"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#Lyricist"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://example.org/music-copyright#hasCreator"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#managedBy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Indicates which organization manages the rights"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#RightsHolder"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "managed by"
+      },
+      {
+        "@language": "ko",
+        "@value": "관리 단체"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#Organization"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#Composer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A person who composes music"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Composer"
+      },
+      {
+        "@language": "ko",
+        "@value": "작곡가"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://example.org/music-copyright#Creator"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#hasRightsHolder",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has rights holder"
+      },
+      {
+        "@language": "ko",
+        "@value": "저작권자"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#RightsHolder"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#Organization",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An organization related to music copyright management"
+      },
+      {
+        "@language": "ko",
+        "@value": "음악 저작권 관리 관련 기관"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Organization"
+      },
+      {
+        "@language": "ko",
+        "@value": "기관"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://xmlns.com/foaf/0.1/Organization"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#hasLicense",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has license"
+      },
+      {
+        "@language": "ko",
+        "@value": "라이선스"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#License"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#KPop",
+    "@type": [
+      "http://example.org/music-copyright#Genre"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "K-Pop"
+      },
+      {
+        "@language": "ko",
+        "@value": "케이팝"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rh_dynamite_2",
+    "@type": [
+      "http://example.org/music-copyright#RightsHolder"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@value": "Sony/ATV Music Publishing"
+      }
+    ],
+    "http://example.org/music-copyright#sharePercentage": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "50.0"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/work_dynamite",
+    "@type": [
+      "http://example.org/music-copyright#MusicalWork"
+    ],
+    "http://example.org/music-copyright#createdDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2020-08-21"
+      }
+    ],
+    "http://example.org/music-copyright#hasComposer": [
+      {
+        "@id": "http://example.org/music-copyright/data/creator_david"
+      }
+    ],
+    "http://example.org/music-copyright#hasGenre": [
+      {
+        "@id": "http://example.org/music-copyright#KPop"
+      }
+    ],
+    "http://example.org/music-copyright#hasLicense": [
+      {
+        "@id": "http://example.org/music-copyright/data/license_streaming"
+      },
+      {
+        "@id": "http://example.org/music-copyright/data/license_sync"
+      }
+    ],
+    "http://example.org/music-copyright#hasLyricist": [
+      {
+        "@id": "http://example.org/music-copyright/data/lyricist_jessica"
+      }
+    ],
+    "http://example.org/music-copyright#hasRightsHolder": [
+      {
+        "@id": "http://example.org/music-copyright/data/rh_dynamite_1"
+      },
+      {
+        "@id": "http://example.org/music-copyright/data/rh_dynamite_2"
+      }
+    ],
+    "http://example.org/music-copyright#iswcCode": [
+      {
+        "@value": "T-123.456.789-0"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "Dynamite"
+      }
+    ],
+    "http://example.org/music-copyright#titleKorean": [
+      {
+        "@language": "ko",
+        "@value": "다이너마이트"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#Lyricist",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A person who writes lyrics"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Lyricist"
+      },
+      {
+        "@language": "ko",
+        "@value": "작사가"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://example.org/music-copyright#Creator"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#Performer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A person who performs a musical work"
+      },
+      {
+        "@language": "ko",
+        "@value": "음악 저작물을 실연하는 사람 (가수, 연주자)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Performer"
+      },
+      {
+        "@language": "ko",
+        "@value": "실연자"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/performer_cover_artist",
+    "@type": [
+      "http://example.org/music-copyright#Performer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/fkmp"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "김커버"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "커버가수"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "김커버"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#HipHop",
+    "@type": [
+      "http://example.org/music-copyright#Genre"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Hip Hop"
+      },
+      {
+        "@language": "ko",
+        "@value": "힙합"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rh_celebrity_1",
+    "@type": [
+      "http://example.org/music-copyright#RightsHolder"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@value": "EDAM Entertainment"
+      }
+    ],
+    "http://example.org/music-copyright#sharePercentage": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "100.0"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#validFrom",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#License"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "valid from"
+      },
+      {
+        "@language": "ko",
+        "@value": "유효 시작일"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#CopyrightCollectiveSociety",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An organization that manages copyrights on behalf of rights holders"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Copyright Collective Society"
+      },
+      {
+        "@language": "ko",
+        "@value": "저작권 신탁관리단체"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://example.org/music-copyright#Organization"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/performer_taeyeon",
+    "@type": [
+      "http://example.org/music-copyright#Performer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/fkmp"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "김태연"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "태연"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "김태연"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/performer_bigbang",
+    "@type": [
+      "http://example.org/music-copyright#Performer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/fkmp"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "빅뱅"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "BIGBANG"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "빅뱅"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#isRemakeOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Indicates this work is a remake of another work"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "is remake of"
+      },
+      {
+        "@language": "ko",
+        "@value": "리메이크 원곡"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#validUntil",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#License"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "valid until"
+      },
+      {
+        "@language": "ko",
+        "@value": "유효 종료일"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/creator_pdogg",
+    "@type": [
+      "http://example.org/music-copyright#Composer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/komca"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "강효원"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "Pdogg"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "강효원"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/lyricist_iu",
+    "@type": [
+      "http://example.org/music-copyright#Lyricist"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/komca"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "이지은"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "아이유"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "이지은"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rh_lilac_1",
+    "@type": [
+      "http://example.org/music-copyright#RightsHolder"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@value": "EDAM Entertainment"
+      }
+    ],
+    "http://example.org/music-copyright#sharePercentage": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "100.0"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#royaltyRate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#License"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "royalty rate"
+      },
+      {
+        "@language": "ko",
+        "@value": "저작권료율"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rec_nightletter_cover",
+    "@type": [
+      "http://example.org/music-copyright#Recording"
+    ],
+    "http://example.org/music-copyright#duration": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#duration",
+        "@value": "PT4M30S"
+      }
+    ],
+    "http://example.org/music-copyright#hasPerformer": [
+      {
+        "@id": "http://example.org/music-copyright/data/performer_cover_artist"
+      }
+    ],
+    "http://example.org/music-copyright#isCoverOf": [
+      {
+        "@id": "http://example.org/music-copyright/data/rec_nightletter_original"
+      }
+    ],
+    "http://example.org/music-copyright#isrcCode": [
+      {
+        "@value": "KRA492300002"
+      }
+    ],
+    "http://example.org/music-copyright#recordingOf": [
+      {
+        "@id": "http://example.org/music-copyright/data/work_nightletter"
+      }
+    ],
+    "http://example.org/music-copyright#releaseDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2023-03-24"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "밤편지 (Cover)"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#RightsHolder",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An entity that holds the copyright to a musical work"
+      },
+      {
+        "@language": "ko",
+        "@value": "음악 저작물의 저작권을 보유한 주체"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Rights Holder"
+      },
+      {
+        "@language": "ko",
+        "@value": "저작권자"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rec_dynamite_original",
+    "@type": [
+      "http://example.org/music-copyright#Recording"
+    ],
+    "http://example.org/music-copyright#duration": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#duration",
+        "@value": "PT3M19S"
+      }
+    ],
+    "http://example.org/music-copyright#hasPerformer": [
+      {
+        "@id": "http://example.org/music-copyright/data/performer_bts"
+      }
+    ],
+    "http://example.org/music-copyright#isrcCode": [
+      {
+        "@value": "KRA492000001"
+      }
+    ],
+    "http://example.org/music-copyright#recordingOf": [
+      {
+        "@id": "http://example.org/music-copyright/data/work_dynamite"
+      }
+    ],
+    "http://example.org/music-copyright#releaseDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2020-08-21"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "Dynamite"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#duration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#Recording"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "duration"
+      },
+      {
+        "@language": "ko",
+        "@value": "재생시간"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#duration"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/license_streaming_licensee",
+    "@type": [
+      "http://example.org/music-copyright#Organization"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@value": "Spotify Korea"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/creator_iu_composer",
+    "@type": [
+      "http://example.org/music-copyright#Composer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/komca"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "이지은"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "아이유"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "이지은"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/lyricist_bang",
+    "@type": [
+      "http://example.org/music-copyright#Lyricist"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/komca"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "방시혁"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "방시혁"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "방시혁"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#Ballad",
+    "@type": [
+      "http://example.org/music-copyright#Genre"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Ballad"
+      },
+      {
+        "@language": "ko",
+        "@value": "발라드"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#hasPerformer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#Recording"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has performer"
+      },
+      {
+        "@language": "ko",
+        "@value": "실연자"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#Performer"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/performer_iu",
+    "@type": [
+      "http://example.org/music-copyright#Performer"
+    ],
+    "http://example.org/music-copyright#managedBy": [
+      {
+        "@id": "http://example.org/music-copyright/data/fkmp"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "이지은"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "아이유"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "이지은"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#Creator",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A person who created a musical work (composer, lyricist)"
+      },
+      {
+        "@language": "ko",
+        "@value": "음악 저작물을 창작한 사람 (작곡가, 작사가)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Creator"
+      },
+      {
+        "@language": "ko",
+        "@value": "저작자"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#hasGenre",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has genre"
+      },
+      {
+        "@language": "ko",
+        "@value": "장르"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#Genre"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rh_dynamite_1",
+    "@type": [
+      "http://example.org/music-copyright#RightsHolder"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@value": "Big Hit Music"
+      }
+    ],
+    "http://example.org/music-copyright#sharePercentage": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "50.0"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/license_streaming",
+    "@type": [
+      "http://example.org/music-copyright#License"
+    ],
+    "http://example.org/music-copyright#licenseType": [
+      {
+        "@value": "streaming"
+      }
+    ],
+    "http://example.org/music-copyright#licensedTo": [
+      {
+        "@id": "http://example.org/music-copyright/data/license_streaming_licensee"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "디지털 스트리밍 라이선스"
+      }
+    ],
+    "http://example.org/music-copyright#royaltyRate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "0.065"
+      }
+    ],
+    "http://example.org/music-copyright#validFrom": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-01-01"
+      }
+    ],
+    "http://example.org/music-copyright#validUntil": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-12-31"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#hasComposer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has composer"
+      },
+      {
+        "@language": "ko",
+        "@value": "작곡가"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://example.org/music-copyright#Composer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://example.org/music-copyright#hasCreator"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#createdDate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#MusicalWork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "created date"
+      },
+      {
+        "@language": "ko",
+        "@value": "창작일"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#isrcCode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "International Standard Recording Code"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#Recording"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "ISRC code"
+      },
+      {
+        "@language": "ko",
+        "@value": "ISRC 코드"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rh_nightletter_1",
+    "@type": [
+      "http://example.org/music-copyright#RightsHolder"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@value": "EDAM Entertainment"
+      }
+    ],
+    "http://example.org/music-copyright#sharePercentage": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "100.0"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#License",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A license granting permission to use a musical work"
+      },
+      {
+        "@language": "ko",
+        "@value": "음악 저작물의 이용을 허락하는 라이선스"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "License"
+      },
+      {
+        "@language": "ko",
+        "@value": "이용허락"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/rec_nightletter_original",
+    "@type": [
+      "http://example.org/music-copyright#Recording"
+    ],
+    "http://example.org/music-copyright#duration": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#duration",
+        "@value": "PT4M25S"
+      }
+    ],
+    "http://example.org/music-copyright#hasPerformer": [
+      {
+        "@id": "http://example.org/music-copyright/data/performer_iu"
+      }
+    ],
+    "http://example.org/music-copyright#isrcCode": [
+      {
+        "@value": "KRA491700002"
+      }
+    ],
+    "http://example.org/music-copyright#recordingOf": [
+      {
+        "@id": "http://example.org/music-copyright/data/work_nightletter"
+      }
+    ],
+    "http://example.org/music-copyright#releaseDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2017-03-24"
+      }
+    ],
+    "http://example.org/music-copyright#title": [
+      {
+        "@value": "밤편지 (Through the Night)"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/license_broadcast",
+    "@type": [
+      "http://example.org/music-copyright#License"
+    ],
+    "http://example.org/music-copyright#licenseType": [
+      {
+        "@value": "broadcast"
+      }
+    ],
+    "http://example.org/music-copyright#licensedTo": [
+      {
+        "@id": "http://example.org/music-copyright/data/license_broadcast_licensee"
+      }
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "방송 사용 라이선스"
+      }
+    ],
+    "http://example.org/music-copyright#royaltyRate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "0.03"
+      }
+    ],
+    "http://example.org/music-copyright#validFrom": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-01-01"
+      }
+    ],
+    "http://example.org/music-copyright#validUntil": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-06-30"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#MusicalWork",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A musical composition that is the subject of copyright"
+      },
+      {
+        "@language": "ko",
+        "@value": "저작권의 대상이 되는 음악 작품"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Musical Work"
+      },
+      {
+        "@language": "ko",
+        "@value": "음악 저작물"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#licenseType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://example.org/music-copyright#License"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "license type"
+      },
+      {
+        "@language": "ko",
+        "@value": "라이선스 유형"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/created": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-01-01"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An ontology for representing music copyright information"
+      },
+      {
+        "@language": "ko",
+        "@value": "음악 저작권 정보를 표현하기 위한 온톨로지"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Music Copyright Ontology"
+      },
+      {
+        "@language": "ko",
+        "@value": "음악저작권 온톨로지"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "1.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/komca",
+    "@type": [
+      "http://example.org/music-copyright#CopyrightCollectiveSociety"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "한국음악저작권협회"
+      },
+      {
+        "@language": "en",
+        "@value": "Korea Music Copyright Association"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "KOMCA"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/creator_david",
+    "@type": [
+      "http://example.org/music-copyright#Composer"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@language": "ko",
+        "@value": "David Stewart"
+      }
+    ],
+    "http://example.org/music-copyright#stageName": [
+      {
+        "@value": "David Stewart"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "David Stewart"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright/data/license_sync_licensee",
+    "@type": [
+      "http://example.org/music-copyright#Organization"
+    ],
+    "http://example.org/music-copyright#name": [
+      {
+        "@value": "Samsung Electronics"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/music-copyright#Recording",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A recorded performance of a musical work"
+      },
+      {
+        "@language": "ko",
+        "@value": "음악 저작물의 녹음된 실연"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Recording"
+      },
+      {
+        "@language": "ko",
+        "@value": "음반/녹음물"
+      }
+    ]
+  }
+]

@@ -1,0 +1,198 @@
+# ============================================================================
+# 음악저작권 온톨로지 SPARQL 질의 예제
+# ============================================================================
+
+PREFIX music: <http://example.org/music-copyright#>
+PREFIX data: <http://example.org/music-copyright/data/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# ----------------------------------------------------------------------------
+# 1. 모든 음악 저작물 목록 조회
+# ----------------------------------------------------------------------------
+# SELECT ?work ?title ?titleKo ?iswcCode
+# WHERE {
+#     ?work a music:MusicalWork ;
+#           music:title ?title .
+#     OPTIONAL { ?work music:titleKorean ?titleKo }
+#     OPTIONAL { ?work music:iswcCode ?iswcCode }
+# }
+# ORDER BY ?title
+
+# ----------------------------------------------------------------------------
+# 2. 특정 실연자(BTS)의 모든 녹음물 조회
+# ----------------------------------------------------------------------------
+# SELECT ?recording ?title ?releaseDate ?workTitle
+# WHERE {
+#     ?recording a music:Recording ;
+#                music:title ?title ;
+#                music:hasPerformer ?performer ;
+#                music:recordingOf ?work .
+#     ?performer music:stageName "BTS" .
+#     ?work music:title ?workTitle .
+#     OPTIONAL { ?recording music:releaseDate ?releaseDate }
+# }
+# ORDER BY ?releaseDate
+
+# ----------------------------------------------------------------------------
+# 3. 아이유가 작사한 모든 곡 조회
+# ----------------------------------------------------------------------------
+# SELECT ?work ?title ?createdDate
+# WHERE {
+#     ?work a music:MusicalWork ;
+#           music:title ?title ;
+#           music:hasLyricist ?lyricist .
+#     ?lyricist music:stageName "아이유" .
+#     OPTIONAL { ?work music:createdDate ?createdDate }
+# }
+# ORDER BY DESC(?createdDate)
+
+# ----------------------------------------------------------------------------
+# 4. 커버 곡과 원곡 관계 조회
+# ----------------------------------------------------------------------------
+# SELECT ?cover ?coverTitle ?original ?originalTitle ?performer
+# WHERE {
+#     ?cover a music:Recording ;
+#            music:title ?coverTitle ;
+#            music:isCoverOf ?original ;
+#            music:hasPerformer ?performerUri .
+#     ?original music:title ?originalTitle .
+#     ?performerUri music:stageName ?performer .
+# }
+
+# ----------------------------------------------------------------------------
+# 5. 장르별 저작물 수 집계
+# ----------------------------------------------------------------------------
+# SELECT ?genre (COUNT(?work) as ?count)
+# WHERE {
+#     ?work a music:MusicalWork ;
+#           music:hasGenre ?genre .
+# }
+# GROUP BY ?genre
+# ORDER BY DESC(?count)
+
+# ----------------------------------------------------------------------------
+# 6. 특정 기간(2020년 이후) 발매된 녹음물
+# ----------------------------------------------------------------------------
+# SELECT ?recording ?title ?releaseDate ?performer
+# WHERE {
+#     ?recording a music:Recording ;
+#                music:title ?title ;
+#                music:releaseDate ?releaseDate ;
+#                music:hasPerformer ?performerUri .
+#     ?performerUri music:stageName ?performer .
+#     FILTER (?releaseDate >= "2020-01-01"^^xsd:date)
+# }
+# ORDER BY ?releaseDate
+
+# ----------------------------------------------------------------------------
+# 7. 공동 저작자가 있는 저작물 조회
+# ----------------------------------------------------------------------------
+# SELECT ?work ?title (COUNT(?composer) as ?composerCount)
+# WHERE {
+#     ?work a music:MusicalWork ;
+#           music:title ?title ;
+#           music:hasComposer ?composer .
+# }
+# GROUP BY ?work ?title
+# HAVING (COUNT(?composer) > 1)
+
+# ----------------------------------------------------------------------------
+# 8. 라이선스 정보 조회
+# ----------------------------------------------------------------------------
+# SELECT ?license ?type ?name ?validFrom ?validUntil ?royaltyRate ?licensee
+# WHERE {
+#     ?license a music:License ;
+#              music:licenseType ?type ;
+#              music:name ?name ;
+#              music:validFrom ?validFrom ;
+#              music:validUntil ?validUntil ;
+#              music:royaltyRate ?royaltyRate ;
+#              music:licensedTo ?licenseeUri .
+#     ?licenseeUri music:name ?licensee .
+# }
+# ORDER BY ?validUntil
+
+# ----------------------------------------------------------------------------
+# 9. 저작권자 지분율 조회
+# ----------------------------------------------------------------------------
+# SELECT ?work ?title ?rightsHolder ?share
+# WHERE {
+#     ?work a music:MusicalWork ;
+#           music:title ?title ;
+#           music:hasRightsHolder ?rhUri .
+#     ?rhUri music:name ?rightsHolder ;
+#            music:sharePercentage ?share .
+# }
+# ORDER BY ?work ?share
+
+# ----------------------------------------------------------------------------
+# 10. 실연자별 녹음물 수 통계
+# ----------------------------------------------------------------------------
+# SELECT ?performer (COUNT(?recording) as ?recordingCount)
+# WHERE {
+#     ?recording a music:Recording ;
+#                music:hasPerformer ?performerUri .
+#     ?performerUri music:stageName ?performer .
+# }
+# GROUP BY ?performer
+# ORDER BY DESC(?recordingCount)
+
+# ============================================================================
+# 11. 커버곡의 전체 저작권 체인 (온톨로지 특징 쿼리)
+# ============================================================================
+# 이 쿼리는 온톨로지의 핵심 특징을 모두 보여줍니다:
+# - MusicalWork ↔ Recording 분리 (같은 곡의 여러 녹음 버전)
+# - 다중 저작자 (작곡가/작사가 분리, 공동 저작)
+# - 권리자와 지분율 (sharePercentage)
+# - 라이선스 정보 (타입, 로열티율)
+# - 저작권 관리단체 연결 (KOMCA, FKMP)
+# ----------------------------------------------------------------------------
+# SELECT ?coverTitle ?coverPerformer ?originalTitle ?originalPerformer
+#        ?composer ?lyricist ?rightsHolder ?sharePercent
+#        ?licenseType ?royaltyRate ?managedBy
+# WHERE {
+#     # 커버 녹음물
+#     ?cover a music:Recording ;
+#            music:title ?coverTitle ;
+#            music:isCoverOf ?originalRec ;
+#            music:hasPerformer ?coverPerformerUri ;
+#            music:recordingOf ?work .
+#     ?coverPerformerUri music:stageName ?coverPerformer .
+#
+#     # 원본 녹음물
+#     ?originalRec music:title ?originalTitle ;
+#                  music:hasPerformer ?origPerformerUri .
+#     ?origPerformerUri music:stageName ?originalPerformer .
+#
+#     # 원곡 저작물의 저작자 정보
+#     ?work music:hasComposer ?composerUri .
+#     ?composerUri music:stageName ?composer .
+#
+#     OPTIONAL {
+#         ?work music:hasLyricist ?lyricistUri .
+#         ?lyricistUri music:stageName ?lyricist .
+#     }
+#
+#     # 권리자와 지분율
+#     OPTIONAL {
+#         ?work music:hasRightsHolder ?rhUri .
+#         ?rhUri music:name ?rightsHolder ;
+#                music:sharePercentage ?sharePercent .
+#     }
+#
+#     # 라이선스 정보
+#     OPTIONAL {
+#         ?work music:hasLicense ?license .
+#         ?license music:licenseType ?licenseType ;
+#                  music:royaltyRate ?royaltyRate .
+#     }
+#
+#     # 관리단체
+#     OPTIONAL {
+#         ?composerUri music:managedBy ?orgUri .
+#         ?orgUri music:name ?managedBy .
+#     }
+# }
+# ORDER BY ?coverTitle

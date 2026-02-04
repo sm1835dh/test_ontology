@@ -1,0 +1,277 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix music: <http://example.org/music-copyright#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+# =============================================================================
+# Musical Work Shape
+# =============================================================================
+
+music:MusicalWorkShape a sh:NodeShape ;
+    sh:targetClass music:MusicalWork ;
+    rdfs:label "Musical Work Shape"@en ;
+    rdfs:label "음악 저작물 Shape"@ko ;
+    rdfs:comment "Validation rules for musical works"@en ;
+
+    # Recording은 제외 (Recording이 MusicalWork와 다른 타입이므로)
+    sh:not [
+        sh:class music:Recording ;
+    ] ;
+
+    # title은 필수 (언어 태그 허용)
+    sh:property [
+        sh:path music:title ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:message "음악 저작물은 반드시 제목(title)이 있어야 합니다."@ko ;
+        sh:message "Musical work must have a title."@en ;
+    ] ;
+
+    # ISWC 코드 형식 검증 (T-XXX.XXX.XXX-X)
+    sh:property [
+        sh:path music:iswcCode ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:pattern "^T-[0-9]{3}\\.[0-9]{3}\\.[0-9]{3}-[0-9]$" ;
+        sh:message "ISWC 코드는 T-XXX.XXX.XXX-X 형식이어야 합니다."@ko ;
+        sh:message "ISWC code must follow T-XXX.XXX.XXX-X format."@en ;
+    ] ;
+
+    # 최소 1명의 저작자 필요 (작곡가 또는 작사가)
+    sh:or (
+        [
+            sh:property [
+                sh:path music:hasComposer ;
+                sh:minCount 1 ;
+            ]
+        ]
+        [
+            sh:property [
+                sh:path music:hasLyricist ;
+                sh:minCount 1 ;
+            ]
+        ]
+    ) ;
+    sh:message "음악 저작물은 최소 1명의 저작자(작곡가 또는 작사가)가 있어야 합니다."@ko ;
+
+    # 창작일은 날짜 형식
+    sh:property [
+        sh:path music:createdDate ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:date ;
+        sh:message "창작일은 날짜(xsd:date) 형식이어야 합니다."@ko ;
+    ] .
+
+# =============================================================================
+# Creator Shape
+# =============================================================================
+
+music:CreatorShape a sh:NodeShape ;
+    sh:targetClass music:Creator ;
+    rdfs:label "Creator Shape"@en ;
+    rdfs:label "저작자 Shape"@ko ;
+
+    # 이름은 필수
+    sh:property [
+        sh:path music:name ;
+        sh:minCount 1 ;
+        sh:message "저작자는 반드시 이름이 있어야 합니다."@ko ;
+    ] ;
+
+    # 예명 (옵션)
+    sh:property [
+        sh:path music:stageName ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+    ] .
+
+# =============================================================================
+# Composer Shape (Creator의 서브클래스)
+# =============================================================================
+
+music:ComposerShape a sh:NodeShape ;
+    sh:targetClass music:Composer ;
+    rdfs:label "Composer Shape"@en ;
+    rdfs:label "작곡가 Shape"@ko ;
+
+    sh:property [
+        sh:path music:name ;
+        sh:minCount 1 ;
+        sh:message "작곡가는 반드시 이름이 있어야 합니다."@ko ;
+    ] .
+
+# =============================================================================
+# Lyricist Shape (Creator의 서브클래스)
+# =============================================================================
+
+music:LyricistShape a sh:NodeShape ;
+    sh:targetClass music:Lyricist ;
+    rdfs:label "Lyricist Shape"@en ;
+    rdfs:label "작사가 Shape"@ko ;
+
+    sh:property [
+        sh:path music:name ;
+        sh:minCount 1 ;
+        sh:message "작사가는 반드시 이름이 있어야 합니다."@ko ;
+    ] .
+
+# =============================================================================
+# Recording Shape
+# =============================================================================
+
+music:RecordingShape a sh:NodeShape ;
+    sh:targetClass music:Recording ;
+    rdfs:label "Recording Shape"@en ;
+    rdfs:label "녹음물 Shape"@ko ;
+
+    # recordingOf는 필수 (원곡 연결)
+    sh:property [
+        sh:path music:recordingOf ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class music:MusicalWork ;
+        sh:message "녹음물은 반드시 원곡(recordingOf)이 연결되어야 합니다."@ko ;
+        sh:message "Recording must be linked to a musical work."@en ;
+    ] ;
+
+    # ISRC 코드 형식 검증 (12자리 영숫자)
+    sh:property [
+        sh:path music:isrcCode ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:pattern "^[A-Z]{2}[A-Z0-9]{3}[0-9]{7}$" ;
+        sh:message "ISRC 코드는 국가코드(2자)+등록자코드(3자)+연도(2자)+일련번호(5자) 형식이어야 합니다."@ko ;
+        sh:message "ISRC code must follow the standard format (CC-XXX-YY-NNNNN)."@en ;
+    ] ;
+
+    # 실연자는 필수
+    sh:property [
+        sh:path music:hasPerformer ;
+        sh:minCount 1 ;
+        sh:class music:Performer ;
+        sh:message "녹음물은 최소 1명의 실연자가 있어야 합니다."@ko ;
+    ] ;
+
+    # 발매일은 날짜 형식
+    sh:property [
+        sh:path music:releaseDate ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:date ;
+    ] ;
+
+    # 재생시간은 duration 형식
+    sh:property [
+        sh:path music:duration ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:duration ;
+    ] .
+
+# =============================================================================
+# Performer Shape
+# =============================================================================
+
+music:PerformerShape a sh:NodeShape ;
+    sh:targetClass music:Performer ;
+    rdfs:label "Performer Shape"@en ;
+    rdfs:label "실연자 Shape"@ko ;
+
+    sh:property [
+        sh:path music:name ;
+        sh:minCount 1 ;
+        sh:message "실연자는 반드시 이름이 있어야 합니다."@ko ;
+    ] ;
+
+    sh:property [
+        sh:path music:stageName ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+    ] .
+
+# =============================================================================
+# License Shape
+# =============================================================================
+
+music:LicenseShape a sh:NodeShape ;
+    sh:targetClass music:License ;
+    rdfs:label "License Shape"@en ;
+    rdfs:label "라이선스 Shape"@ko ;
+
+    # 라이선스 유형은 필수
+    sh:property [
+        sh:path music:licenseType ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:in ( "streaming" "broadcast" "sync" "mechanical" "performance" ) ;
+        sh:message "라이선스 유형은 streaming, broadcast, sync, mechanical, performance 중 하나여야 합니다."@ko ;
+    ] ;
+
+    # 유효 시작일은 필수
+    sh:property [
+        sh:path music:validFrom ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:date ;
+        sh:message "라이선스는 유효 시작일(validFrom)이 필수입니다."@ko ;
+    ] ;
+
+    # 유효 종료일은 필수
+    sh:property [
+        sh:path music:validUntil ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:date ;
+        sh:message "라이선스는 유효 종료일(validUntil)이 필수입니다."@ko ;
+    ] ;
+
+    # 저작권료율은 0~1 사이
+    sh:property [
+        sh:path music:royaltyRate ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0 ;
+        sh:maxInclusive 1 ;
+        sh:message "저작권료율(royaltyRate)은 0과 1 사이의 값이어야 합니다."@ko ;
+    ] .
+
+# =============================================================================
+# Rights Holder Shape
+# =============================================================================
+
+music:RightsHolderShape a sh:NodeShape ;
+    sh:targetClass music:RightsHolder ;
+    rdfs:label "Rights Holder Shape"@en ;
+    rdfs:label "저작권자 Shape"@ko ;
+
+    sh:property [
+        sh:path music:name ;
+        sh:minCount 1 ;
+        sh:message "저작권자는 반드시 이름이 있어야 합니다."@ko ;
+    ] ;
+
+    # 지분율은 0~100 사이
+    sh:property [
+        sh:path music:sharePercentage ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0 ;
+        sh:maxInclusive 100 ;
+        sh:message "지분율(sharePercentage)은 0과 100 사이의 값이어야 합니다."@ko ;
+    ] .
+
+# =============================================================================
+# Organization Shape
+# =============================================================================
+
+music:OrganizationShape a sh:NodeShape ;
+    sh:targetClass music:Organization ;
+    rdfs:label "Organization Shape"@en ;
+    rdfs:label "기관 Shape"@ko ;
+
+    sh:property [
+        sh:path music:name ;
+        sh:minCount 1 ;
+        sh:message "기관은 반드시 이름이 있어야 합니다."@ko ;
+    ] .

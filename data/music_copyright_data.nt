@@ -1,0 +1,464 @@
+<http://example.org/music-copyright#hasCreator> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#Creator> .
+<http://example.org/music-copyright#managedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright#hasPerformer> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#Performer> .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#hasRightsHolder> <http://example.org/music-copyright/data/rh_lilac_1> .
+<http://example.org/music-copyright#Organization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://xmlns.com/foaf/0.1/Organization> .
+<http://example.org/music-copyright#titleKorean> <http://www.w3.org/2000/01/rdf-schema#label> "Korean title"@en .
+<http://example.org/music-copyright/data/license_broadcast> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#License> .
+<http://example.org/music-copyright#Lyricist> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://example.org/music-copyright#Creator> .
+<http://example.org/music-copyright/data/rh_springday_1> <http://example.org/music-copyright#name> "Big Hit Music" .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#hasComposer> <http://example.org/music-copyright/data/creator_jehwi> .
+<http://example.org/music-copyright#managedBy> <http://www.w3.org/2000/01/rdf-schema#label> "managed by"@en .
+_:n4bd2ef38ab234296a7799f182f4f9124b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://example.org/music-copyright#Organization> .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#hasGenre> <http://example.org/music-copyright#KPop> .
+<http://example.org/music-copyright#hasRightsHolder> <http://www.w3.org/2000/01/rdf-schema#label> "저작권자"@ko .
+<http://example.org/music-copyright> <http://www.w3.org/2000/01/rdf-schema#comment> "An ontology for representing music copyright information"@en .
+<http://example.org/music-copyright#Creator> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://xmlns.com/foaf/0.1/Person> .
+<http://example.org/music-copyright/data/creator_david> <http://example.org/music-copyright#name> "David Stewart"@ko .
+<http://example.org/music-copyright#hasLicense> <http://www.w3.org/2000/01/rdf-schema#label> "has license"@en .
+<http://example.org/music-copyright/data/performer_cover_artist> <http://example.org/music-copyright#name> "김커버"@ko .
+<http://example.org/music-copyright#Creator> <http://www.w3.org/2000/01/rdf-schema#label> "Creator"@en .
+<http://example.org/music-copyright/data/work_celebrity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright#hasPerformer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright/data/license_streaming> <http://example.org/music-copyright#name> "디지털 스트리밍 라이선스"@ko .
+<http://example.org/music-copyright/data/rec_springday_original> <http://example.org/music-copyright#releaseDate> "2017-02-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/rec_springday_cover> <http://example.org/music-copyright#isCoverOf> <http://example.org/music-copyright/data/rec_springday_original> .
+<http://example.org/music-copyright#licensedTo> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#Organization> .
+<http://example.org/music-copyright/data/rec_springday_cover> <http://example.org/music-copyright#releaseDate> "2023-02-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#createdDate> "2021-01-27"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#hasComposer> <http://www.w3.org/2000/01/rdf-schema#label> "has composer"@en .
+<http://example.org/music-copyright/data/rh_dynamite_1> <http://example.org/music-copyright#name> "Big Hit Music" .
+<http://example.org/music-copyright#recordingOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright#hasComposer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/rh_celebrity_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#RightsHolder> .
+<http://example.org/music-copyright#recordingOf> <http://www.w3.org/2000/01/rdf-schema#label> "원곡"@ko .
+<http://example.org/music-copyright/data/performer_taeyeon> <http://example.org/music-copyright#name> "김태연"@ko .
+_:n4bd2ef38ab234296a7799f182f4f9124b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://example.org/music-copyright#Performer> .
+<http://example.org/music-copyright/data/rec_celebrity_original> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright#Performer> <http://www.w3.org/2000/01/rdf-schema#comment> "음악 저작물을 실연하는 사람 (가수, 연주자)"@ko .
+<http://example.org/music-copyright/data/fkmp> <http://example.org/music-copyright#name> "한국음악실연자연합회"@ko .
+<http://example.org/music-copyright#KPop> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Genre> .
+<http://example.org/music-copyright/data/performer_taeyeon> <http://example.org/music-copyright#stageName> "태연" .
+<http://example.org/music-copyright/data/performer_cover_artist> <http://example.org/music-copyright#stageName> "커버가수" .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#hasLicense> <http://example.org/music-copyright/data/license_streaming> .
+<http://example.org/music-copyright/data/license_broadcast> <http://example.org/music-copyright#name> "방송 사용 라이선스"@ko .
+<http://example.org/music-copyright#titleKorean> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/komca> <http://example.org/music-copyright#name> "한국음악저작권협회"@ko .
+_:n4bd2ef38ab234296a7799f182f4f9124b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n4bd2ef38ab234296a7799f182f4f9124b4 .
+<http://example.org/music-copyright/data/performer_bts> <http://example.org/music-copyright#stageName> "BTS" .
+<http://example.org/music-copyright/data/rec_nightletter_original> <http://example.org/music-copyright#hasPerformer> <http://example.org/music-copyright/data/performer_iu> .
+<http://example.org/music-copyright/data/rec_dynamite_original> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright/data/rec_springday_original> <http://example.org/music-copyright#duration> "PT4M34S"^^<http://www.w3.org/2001/XMLSchema#duration> .
+<http://example.org/music-copyright#Creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright/data/performer_bts> <http://xmlns.com/foaf/0.1/name> "방탄소년단" .
+<http://example.org/music-copyright#hasPerformer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#hasGenre> <http://example.org/music-copyright#KPop> .
+<http://example.org/music-copyright#Recording> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright/data/rec_dynamite_original> <http://example.org/music-copyright#duration> "PT3M19S"^^<http://www.w3.org/2001/XMLSchema#duration> .
+<http://example.org/music-copyright#CopyrightCollectiveSociety> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://example.org/music-copyright#Organization> .
+<http://example.org/music-copyright#Recording> <http://www.w3.org/2000/01/rdf-schema#comment> "음악 저작물의 녹음된 실연"@ko .
+<http://example.org/music-copyright#hasLicense> <http://www.w3.org/2000/01/rdf-schema#label> "라이선스"@ko .
+_:n4bd2ef38ab234296a7799f182f4f9124b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n4bd2ef38ab234296a7799f182f4f9124b3 .
+<http://example.org/music-copyright/data/rh_dynamite_2> <http://example.org/music-copyright#sharePercentage> "50.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright/data/lyricist_bang> <http://example.org/music-copyright#stageName> "방시혁" .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#createdDate> "2017-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#Dance> <http://www.w3.org/2000/01/rdf-schema#label> "Dance"@en .
+<http://example.org/music-copyright/data/work_dynamite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#hasRightsHolder> <http://example.org/music-copyright/data/rh_dynamite_1> .
+<http://example.org/music-copyright#KPop> <http://www.w3.org/2000/01/rdf-schema#label> "K-Pop"@en .
+<http://example.org/music-copyright/data/license_streaming> <http://example.org/music-copyright#royaltyRate> "0.065"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright/data/rec_nightletter_original> <http://example.org/music-copyright#duration> "PT4M25S"^^<http://www.w3.org/2001/XMLSchema#duration> .
+<http://example.org/music-copyright#validFrom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/license_sync> <http://example.org/music-copyright#royaltyRate> "0.1"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright#Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright/data/fkmp> <http://www.w3.org/2000/01/rdf-schema#label> "FKMP" .
+<http://example.org/music-copyright/data/creator_jonghoon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Composer> .
+<http://example.org/music-copyright#isrcCode> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright#isrcCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/music-copyright/data/rec_celebrity_original> <http://example.org/music-copyright#hasPerformer> <http://example.org/music-copyright/data/performer_iu> .
+<http://example.org/music-copyright/data/rec_nightletter_cover> <http://example.org/music-copyright#hasPerformer> <http://example.org/music-copyright/data/performer_cover_artist> .
+<http://example.org/music-copyright#hasRightsHolder> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#RightsHolder> .
+<http://example.org/music-copyright/data/creator_bang> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Composer> .
+<http://example.org/music-copyright#sharePercentage> <http://www.w3.org/2000/01/rdf-schema#label> "share percentage"@en .
+<http://example.org/music-copyright/data/rec_springday_cover> <http://example.org/music-copyright#duration> "PT4M40S"^^<http://www.w3.org/2001/XMLSchema#duration> .
+<http://example.org/music-copyright/data/creator_jehwi> <http://xmlns.com/foaf/0.1/name> "제휘" .
+<http://example.org/music-copyright/data/rh_dynamite_1> <http://example.org/music-copyright#sharePercentage> "50.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright#iswcCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright#hasComposer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright#Composer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright/data/license_sync_licensee> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Organization> .
+<http://example.org/music-copyright#royaltyRate> <http://www.w3.org/2000/01/rdf-schema#label> "저작권료율"@ko .
+<http://example.org/music-copyright/data/rec_springday_cover> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright/data/rec_celebrity_original> <http://example.org/music-copyright#recordingOf> <http://example.org/music-copyright/data/work_celebrity> .
+<http://example.org/music-copyright#Genre> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright#MusicalWork> <http://www.w3.org/2000/01/rdf-schema#comment> "A musical composition that is the subject of copyright"@en .
+<http://example.org/music-copyright#hasLyricist> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://example.org/music-copyright#hasCreator> .
+<http://example.org/music-copyright#recordingOf> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a recording to its original musical work"@en .
+<http://example.org/music-copyright#hasCreator> <http://www.w3.org/2000/01/rdf-schema#label> "has creator"@en .
+<http://example.org/music-copyright#Ballad> <http://www.w3.org/2000/01/rdf-schema#label> "발라드"@ko .
+<http://example.org/music-copyright/data/rec_springday_cover> <http://example.org/music-copyright#recordingOf> <http://example.org/music-copyright/data/work_springday> .
+<http://example.org/music-copyright/data/performer_taeyeon> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/fkmp> .
+<http://example.org/music-copyright/data/creator_david> <http://xmlns.com/foaf/0.1/name> "David Stewart" .
+<http://example.org/music-copyright/data/rh_springday_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#RightsHolder> .
+<http://example.org/music-copyright#Composer> <http://www.w3.org/2000/01/rdf-schema#label> "Composer"@en .
+<http://example.org/music-copyright#validFrom> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#isCoverOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright#titleKorean> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/music-copyright#isrcCode> <http://www.w3.org/2000/01/rdf-schema#label> "ISRC 코드"@ko .
+<http://example.org/music-copyright/data/rec_dynamite_original> <http://example.org/music-copyright#releaseDate> "2020-08-21"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/rec_nightletter_cover> <http://example.org/music-copyright#duration> "PT4M30S"^^<http://www.w3.org/2001/XMLSchema#duration> .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#hasComposer> <http://example.org/music-copyright/data/creator_jonghoon> .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#hasLyricist> <http://example.org/music-copyright/data/lyricist_iu> .
+<http://example.org/music-copyright/data/rh_nightletter_1> <http://example.org/music-copyright#name> "EDAM Entertainment" .
+<http://example.org/music-copyright/data/creator_jehwi> <http://example.org/music-copyright#name> "제휘"@ko .
+<http://example.org/music-copyright/data/komca> <http://example.org/music-copyright#name> "Korea Music Copyright Association"@en .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#hasLyricist> <http://example.org/music-copyright/data/lyricist_iu> .
+<http://example.org/music-copyright#hasPerformer> <http://www.w3.org/2000/01/rdf-schema#label> "실연자"@ko .
+<http://example.org/music-copyright#duration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/performer_bigbang> <http://example.org/music-copyright#name> "빅뱅"@ko .
+<http://example.org/music-copyright/data/rec_dynamite_original> <http://example.org/music-copyright#title> "Dynamite" .
+<http://example.org/music-copyright#name> <http://www.w3.org/2000/01/rdf-schema#label> "name"@en .
+<http://example.org/music-copyright/data/lyricist_jessica> <http://example.org/music-copyright#name> "Jessica Agombar"@ko .
+<http://example.org/music-copyright#KPop> <http://www.w3.org/2000/01/rdf-schema#label> "케이팝"@ko .
+<http://example.org/music-copyright#Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organization"@en .
+<http://example.org/music-copyright#Recording> <http://www.w3.org/2000/01/rdf-schema#label> "Recording"@en .
+<http://example.org/music-copyright#isRemakeOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright#hasRightsHolder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright#Genre> <http://www.w3.org/2000/01/rdf-schema#label> "Genre"@en .
+<http://example.org/music-copyright#CopyrightCollectiveSociety> <http://www.w3.org/2000/01/rdf-schema#label> "저작권 신탁관리단체"@ko .
+<http://example.org/music-copyright#Genre> <http://www.w3.org/2000/01/rdf-schema#label> "장르"@ko .
+<http://example.org/music-copyright/data/lyricist_jessica> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Lyricist> .
+<http://example.org/music-copyright/data/performer_bts> <http://schema.org/member> "Jung Kook" .
+<http://example.org/music-copyright#title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/work_lilac> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright#Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "음악 저작권 관리 관련 기관"@ko .
+<http://example.org/music-copyright#hasComposer> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#Composer> .
+<http://example.org/music-copyright#hasComposer> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://example.org/music-copyright#hasCreator> .
+<http://example.org/music-copyright#releaseDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#Lyricist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright#isrcCode> <http://www.w3.org/2000/01/rdf-schema#label> "ISRC code"@en .
+<http://example.org/music-copyright#isRemakeOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/work_springday> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright#sharePercentage> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright#MusicalWork> <http://www.w3.org/2000/01/rdf-schema#comment> "저작권의 대상이 되는 음악 작품"@ko .
+<http://example.org/music-copyright/data/rec_springday_original> <http://example.org/music-copyright#isrcCode> "KRA491700001" .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#iswcCode> "T-123.456.789-0" .
+<http://example.org/music-copyright#iswcCode> <http://www.w3.org/2000/01/rdf-schema#label> "ISWC code"@en .
+<http://example.org/music-copyright/data/performer_taeyeon> <http://xmlns.com/foaf/0.1/name> "김태연" .
+<http://example.org/music-copyright#hasLyricist> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#Lyricist> .
+<http://example.org/music-copyright#releaseDate> <http://www.w3.org/2000/01/rdf-schema#label> "release date"@en .
+<http://example.org/music-copyright/data/performer_taeyeon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Performer> .
+<http://example.org/music-copyright#duration> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright/data/rec_nightletter_original> <http://example.org/music-copyright#title> "밤편지 (Through the Night)" .
+<http://example.org/music-copyright#titleKorean> <http://www.w3.org/2000/01/rdf-schema#label> "한글 제목"@ko .
+<http://example.org/music-copyright#royaltyRate> <http://www.w3.org/2000/01/rdf-schema#label> "royalty rate"@en .
+<http://example.org/music-copyright/data/performer_bigbang> <http://xmlns.com/foaf/0.1/name> "빅뱅" .
+<http://example.org/music-copyright#name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/music-copyright/data/komca> <http://www.w3.org/2000/01/rdf-schema#label> "KOMCA" .
+<http://example.org/music-copyright/data/license_sync> <http://example.org/music-copyright#licenseType> "sync" .
+<http://example.org/music-copyright#name> <http://www.w3.org/2000/01/rdf-schema#domain> _:n4bd2ef38ab234296a7799f182f4f9124b1 .
+<http://example.org/music-copyright#royaltyRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright/data/rec_springday_original> <http://example.org/music-copyright#hasPerformer> <http://example.org/music-copyright/data/performer_bts> .
+<http://example.org/music-copyright#title> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#title> "Spring Day" .
+<http://example.org/music-copyright/data/performer_iu> <http://example.org/music-copyright#name> "이지은"@ko .
+<http://example.org/music-copyright/data/rec_nightletter_original> <http://example.org/music-copyright#recordingOf> <http://example.org/music-copyright/data/work_nightletter> .
+<http://example.org/music-copyright/data/rec_nightletter_cover> <http://example.org/music-copyright#recordingOf> <http://example.org/music-copyright/data/work_nightletter> .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#hasComposer> <http://example.org/music-copyright/data/creator_iu_composer> .
+<http://example.org/music-copyright#License> <http://www.w3.org/2000/01/rdf-schema#comment> "A license granting permission to use a musical work"@en .
+_:n4bd2ef38ab234296a7799f182f4f9124b1 <http://www.w3.org/2002/07/owl#unionOf> _:n4bd2ef38ab234296a7799f182f4f9124b2 .
+<http://example.org/music-copyright/data/rh_nightletter_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#RightsHolder> .
+<http://example.org/music-copyright#iswcCode> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/performer_bts> <http://schema.org/member> "V" .
+<http://example.org/music-copyright/data/rec_nightletter_original> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright#isCoverOf> <http://www.w3.org/2000/01/rdf-schema#label> "커버 원곡"@ko .
+<http://example.org/music-copyright/data/performer_cover_artist> <http://xmlns.com/foaf/0.1/name> "김커버" .
+<http://example.org/music-copyright#Creator> <http://www.w3.org/2000/01/rdf-schema#comment> "A person who created a musical work (composer, lyricist)"@en .
+<http://example.org/music-copyright> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.0" .
+<http://example.org/music-copyright/data/performer_bts> <http://schema.org/member> "Jimin" .
+<http://example.org/music-copyright> <http://www.w3.org/2000/01/rdf-schema#comment> "음악 저작권 정보를 표현하기 위한 온톨로지"@ko .
+<http://example.org/music-copyright#HipHop> <http://www.w3.org/2000/01/rdf-schema#label> "Hip Hop"@en .
+<http://example.org/music-copyright/data/rec_springday_original> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright#duration> <http://www.w3.org/2000/01/rdf-schema#label> "재생시간"@ko .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#hasLicense> <http://example.org/music-copyright/data/license_streaming> .
+<http://example.org/music-copyright#Composer> <http://www.w3.org/2000/01/rdf-schema#comment> "A person who composes music"@en .
+<http://example.org/music-copyright/data/rec_nightletter_original> <http://example.org/music-copyright#releaseDate> "2017-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#iswcCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/music-copyright#RightsHolder> <http://www.w3.org/2000/01/rdf-schema#label> "Rights Holder"@en .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#hasLicense> <http://example.org/music-copyright/data/license_streaming> .
+<http://example.org/music-copyright/data/fkmp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#CopyrightCollectiveSociety> .
+<http://example.org/music-copyright/data/rec_springday_original> <http://example.org/music-copyright#recordingOf> <http://example.org/music-copyright/data/work_springday> .
+<http://example.org/music-copyright#isRemakeOf> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates this work is a remake of another work"@en .
+<http://example.org/music-copyright/data/creator_david> <http://example.org/music-copyright#stageName> "David Stewart" .
+<http://example.org/music-copyright/data/rec_springday_cover> <http://example.org/music-copyright#hasPerformer> <http://example.org/music-copyright/data/performer_taeyeon> .
+<http://example.org/music-copyright/data/creator_pdogg> <http://xmlns.com/foaf/0.1/name> "강효원" .
+<http://example.org/music-copyright#managedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#Organization> .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#hasGenre> <http://example.org/music-copyright#KPop> .
+<http://example.org/music-copyright#Recording> <http://www.w3.org/2000/01/rdf-schema#label> "음반/녹음물"@ko .
+<http://example.org/music-copyright#hasComposer> <http://www.w3.org/2000/01/rdf-schema#label> "작곡가"@ko .
+<http://example.org/music-copyright/data/performer_bigbang> <http://example.org/music-copyright#stageName> "BIGBANG" .
+<http://example.org/music-copyright/data/creator_bang> <http://xmlns.com/foaf/0.1/name> "방시혁" .
+<http://example.org/music-copyright#hasLicense> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/lyricist_iu> <http://xmlns.com/foaf/0.1/name> "이지은" .
+<http://example.org/music-copyright#CopyrightCollectiveSociety> <http://www.w3.org/2000/01/rdf-schema#label> "Copyright Collective Society"@en .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#title> "LILAC" .
+<http://example.org/music-copyright#Recording> <http://www.w3.org/2000/01/rdf-schema#comment> "A recorded performance of a musical work"@en .
+<http://example.org/music-copyright#validUntil> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#hasGenre> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright/data/lyricist_bang> <http://example.org/music-copyright#name> "방시혁"@ko .
+<http://example.org/music-copyright#licensedTo> <http://www.w3.org/2000/01/rdf-schema#label> "라이선스 허여 대상"@ko .
+<http://example.org/music-copyright/data/rh_lilac_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#RightsHolder> .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#hasLicense> <http://example.org/music-copyright/data/license_streaming> .
+<http://example.org/music-copyright#releaseDate> <http://www.w3.org/2000/01/rdf-schema#label> "발매일"@ko .
+<http://example.org/music-copyright/data/performer_bts> <http://schema.org/member> "Jin" .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#hasComposer> <http://example.org/music-copyright/data/creator_jonghoon> .
+<http://example.org/music-copyright/data/lyricist_bang> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/komca> .
+<http://example.org/music-copyright#RnB> <http://www.w3.org/2000/01/rdf-schema#label> "알앤비"@ko .
+<http://example.org/music-copyright/data/rh_dynamite_2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#RightsHolder> .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#hasLicense> <http://example.org/music-copyright/data/license_streaming> .
+<http://example.org/music-copyright#releaseDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/rec_springday_original> <http://example.org/music-copyright#title> "봄날 (Spring Day)" .
+<http://example.org/music-copyright/data/performer_bigbang> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/fkmp> .
+<http://example.org/music-copyright#RightsHolder> <http://www.w3.org/2000/01/rdf-schema#comment> "An entity that holds the copyright to a musical work"@en .
+<http://example.org/music-copyright/data/rec_nightletter_cover> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright/data/rec_celebrity_original> <http://example.org/music-copyright#releaseDate> "2021-01-27"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/lyricist_iu> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/komca> .
+<http://example.org/music-copyright#hasLyricist> <http://www.w3.org/2000/01/rdf-schema#label> "has lyricist"@en .
+<http://example.org/music-copyright#hasGenre> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/lyricist_jessica> <http://xmlns.com/foaf/0.1/name> "Jessica Agombar" .
+<http://example.org/music-copyright#MusicalWork> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright#licenseType> <http://www.w3.org/2000/01/rdf-schema#label> "license type"@en .
+<http://example.org/music-copyright#validUntil> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#License> .
+<http://example.org/music-copyright/data/rh_dynamite_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#RightsHolder> .
+<http://example.org/music-copyright#hasGenre> <http://www.w3.org/2000/01/rdf-schema#label> "장르"@ko .
+<http://example.org/music-copyright#MusicalWork> <http://www.w3.org/2000/01/rdf-schema#label> "음악 저작물"@ko .
+<http://example.org/music-copyright#License> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#titleKorean> "다이너마이트"@ko .
+<http://example.org/music-copyright#hasLyricist> <http://www.w3.org/2000/01/rdf-schema#label> "작사가"@ko .
+<http://example.org/music-copyright/data/work_nightletter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright#License> <http://www.w3.org/2000/01/rdf-schema#label> "이용허락"@ko .
+<http://example.org/music-copyright#licenseType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/license_streaming_licensee> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Organization> .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#title> "Celebrity" .
+<http://example.org/music-copyright#hasCreator> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/rec_celebrity_original> <http://example.org/music-copyright#title> "Celebrity" .
+<http://example.org/music-copyright#titleKorean> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://example.org/music-copyright#title> .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#iswcCode> "T-456.789.012-3" .
+<http://example.org/music-copyright/data/rec_springday_cover> <http://example.org/music-copyright#title> "봄날 (Cover)" .
+_:n4bd2ef38ab234296a7799f182f4f9124b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright/data/performer_bts> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Performer> .
+<http://example.org/music-copyright/data/rh_dynamite_2> <http://example.org/music-copyright#name> "Sony/ATV Music Publishing" .
+<http://example.org/music-copyright/data/license_sync> <http://example.org/music-copyright#licensedTo> <http://example.org/music-copyright/data/license_sync_licensee> .
+<http://example.org/music-copyright/data/rec_lilac_original> <http://example.org/music-copyright#hasPerformer> <http://example.org/music-copyright/data/performer_iu> .
+<http://example.org/music-copyright> <http://www.w3.org/2000/01/rdf-schema#label> "음악저작권 온톨로지"@ko .
+<http://example.org/music-copyright#recordingOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#MusicalWork> .
+_:n4bd2ef38ab234296a7799f182f4f9124b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://example.org/music-copyright#Creator> .
+<http://example.org/music-copyright/data/creator_iu_composer> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/komca> .
+<http://example.org/music-copyright#stageName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/performer_iu> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/fkmp> .
+<http://example.org/music-copyright/data/license_streaming> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#License> .
+<http://example.org/music-copyright#HipHop> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Genre> .
+<http://example.org/music-copyright/data/rh_celebrity_1> <http://example.org/music-copyright#sharePercentage> "100.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright> <http://www.w3.org/2000/01/rdf-schema#label> "Music Copyright Ontology"@en .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#hasComposer> <http://example.org/music-copyright/data/creator_iu_composer> .
+<http://example.org/music-copyright/data/rh_celebrity_1> <http://example.org/music-copyright#name> "EDAM Entertainment" .
+<http://example.org/music-copyright#RightsHolder> <http://www.w3.org/2000/01/rdf-schema#label> "저작권자"@ko .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#hasComposer> <http://example.org/music-copyright/data/creator_iu_composer> .
+<http://example.org/music-copyright#stageName> <http://www.w3.org/2000/01/rdf-schema#label> "stage name"@en .
+<http://example.org/music-copyright#License> <http://www.w3.org/2000/01/rdf-schema#label> "License"@en .
+<http://example.org/music-copyright#RnB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Genre> .
+<http://example.org/music-copyright#hasLicense> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#License> .
+<http://example.org/music-copyright/data/performer_bts> <http://schema.org/member> "j-hope" .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#titleKorean> "라일락"@ko .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#titleKorean> "밤편지"@ko .
+<http://example.org/music-copyright#Organization> <http://www.w3.org/2000/01/rdf-schema#label> "기관"@ko .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#titleKorean> "셀러브리티"@ko .
+<http://example.org/music-copyright/data/creator_pdogg> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/komca> .
+<http://example.org/music-copyright#stageName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#Performer> .
+<http://example.org/music-copyright/data/creator_jonghoon> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/komca> .
+<http://example.org/music-copyright/data/lyricist_iu> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Lyricist> .
+<http://example.org/music-copyright/data/creator_jehwi> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/komca> .
+<http://example.org/music-copyright/data/rec_nightletter_cover> <http://example.org/music-copyright#isrcCode> "KRA492300002" .
+<http://example.org/music-copyright/data/license_streaming> <http://example.org/music-copyright#licenseType> "streaming" .
+<http://example.org/music-copyright#duration> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#duration> .
+<http://example.org/music-copyright/data/license_sync_licensee> <http://example.org/music-copyright#name> "Samsung Electronics" .
+<http://example.org/music-copyright#Creator> <http://www.w3.org/2000/01/rdf-schema#label> "저작자"@ko .
+<http://example.org/music-copyright#title> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/music-copyright/data/creator_bang> <http://example.org/music-copyright#stageName> "방시혁" .
+<http://example.org/music-copyright/data/rec_springday_cover> <http://example.org/music-copyright#isrcCode> "KRA492300001" .
+<http://example.org/music-copyright/data/creator_pdogg> <http://example.org/music-copyright#name> "강효원"@ko .
+<http://example.org/music-copyright#Performer> <http://www.w3.org/2000/01/rdf-schema#label> "Performer"@en .
+<http://example.org/music-copyright/data/lyricist_bang> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Lyricist> .
+<http://example.org/music-copyright/data/license_broadcast> <http://example.org/music-copyright#validUntil> "2024-06-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#iswcCode> <http://www.w3.org/2000/01/rdf-schema#comment> "International Standard Musical Work Code"@en .
+<http://example.org/music-copyright#License> <http://www.w3.org/2000/01/rdf-schema#comment> "음악 저작물의 이용을 허락하는 라이선스"@ko .
+<http://example.org/music-copyright#licenseType> <http://www.w3.org/2000/01/rdf-schema#label> "라이선스 유형"@ko .
+<http://example.org/music-copyright#CopyrightCollectiveSociety> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright/data/creator_iu_composer> <http://xmlns.com/foaf/0.1/name> "이지은" .
+<http://example.org/music-copyright#RightsHolder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright#RnB> <http://www.w3.org/2000/01/rdf-schema#label> "R&B"@en .
+<http://example.org/music-copyright/data/license_broadcast_licensee> <http://example.org/music-copyright#name> "KBS" .
+<http://example.org/music-copyright#royaltyRate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#License> .
+<http://example.org/music-copyright#managedBy> <http://www.w3.org/2000/01/rdf-schema#label> "관리 단체"@ko .
+<http://example.org/music-copyright#hasLicense> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright#createdDate> <http://www.w3.org/2000/01/rdf-schema#label> "창작일"@ko .
+<http://example.org/music-copyright#isRemakeOf> <http://www.w3.org/2000/01/rdf-schema#label> "리메이크 원곡"@ko .
+<http://example.org/music-copyright#validFrom> <http://www.w3.org/2000/01/rdf-schema#label> "유효 시작일"@ko .
+<http://example.org/music-copyright#Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "An organization related to music copyright management"@en .
+<http://example.org/music-copyright/data/license_broadcast> <http://example.org/music-copyright#licensedTo> <http://example.org/music-copyright/data/license_broadcast_licensee> .
+<http://example.org/music-copyright#licensedTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#title> "Through the Night" .
+<http://example.org/music-copyright/data/rec_dynamite_original> <http://example.org/music-copyright#isrcCode> "KRA492000001" .
+<http://example.org/music-copyright#validFrom> <http://www.w3.org/2000/01/rdf-schema#label> "valid from"@en .
+<http://example.org/music-copyright/data/performer_cover_artist> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/fkmp> .
+<http://example.org/music-copyright#validUntil> <http://www.w3.org/2000/01/rdf-schema#label> "유효 종료일"@ko .
+<http://example.org/music-copyright#managedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#RightsHolder> .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#hasGenre> <http://example.org/music-copyright#Ballad> .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#hasRightsHolder> <http://example.org/music-copyright/data/rh_dynamite_2> .
+<http://example.org/music-copyright#Composer> <http://www.w3.org/2000/01/rdf-schema#label> "작곡가"@ko .
+<http://example.org/music-copyright/data/license_broadcast> <http://example.org/music-copyright#royaltyRate> "0.03"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright#Performer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#hasRightsHolder> <http://example.org/music-copyright/data/rh_springday_1> .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#hasLyricist> <http://example.org/music-copyright/data/lyricist_bang> .
+<http://example.org/music-copyright#hasCreator> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a musical work to its creator"@en .
+<http://example.org/music-copyright#title> <http://www.w3.org/2000/01/rdf-schema#label> "title"@en .
+<http://example.org/music-copyright/data/creator_pdogg> <http://example.org/music-copyright#stageName> "Pdogg" .
+<http://example.org/music-copyright#isCoverOf> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates this recording is a cover of another recording"@en .
+<http://example.org/music-copyright/data/license_sync> <http://example.org/music-copyright#validUntil> "2025-02-28"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/creator_jonghoon> <http://example.org/music-copyright#name> "이종훈"@ko .
+<http://example.org/music-copyright/data/rh_springday_1> <http://example.org/music-copyright#sharePercentage> "100.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright/data/rec_nightletter_cover> <http://example.org/music-copyright#isCoverOf> <http://example.org/music-copyright/data/rec_nightletter_original> .
+<http://example.org/music-copyright#createdDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/creator_jehwi> <http://example.org/music-copyright#stageName> "제휘" .
+<http://example.org/music-copyright/data/rec_dynamite_original> <http://example.org/music-copyright#recordingOf> <http://example.org/music-copyright/data/work_dynamite> .
+<http://example.org/music-copyright#isCoverOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright/data/license_streaming> <http://example.org/music-copyright#validUntil> "2024-12-31"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/creator_iu_composer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Composer> .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#createdDate> "2017-02-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/rec_lilac_original> <http://example.org/music-copyright#recordingOf> <http://example.org/music-copyright/data/work_lilac> .
+<http://example.org/music-copyright#isRemakeOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/creator_jonghoon> <http://xmlns.com/foaf/0.1/name> "이종훈" .
+<http://example.org/music-copyright#name> <http://www.w3.org/2000/01/rdf-schema#label> "이름"@ko .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#hasGenre> <http://example.org/music-copyright#Ballad> .
+<http://example.org/music-copyright/data/rh_nightletter_1> <http://example.org/music-copyright#sharePercentage> "100.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright/data/license_sync> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#License> .
+<http://example.org/music-copyright#Ballad> <http://www.w3.org/2000/01/rdf-schema#label> "Ballad"@en .
+<http://example.org/music-copyright/data/license_broadcast_licensee> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Organization> .
+<http://example.org/music-copyright/data/rec_lilac_original> <http://example.org/music-copyright#isrcCode> "KRA492100001" .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#hasLicense> <http://example.org/music-copyright/data/license_broadcast> .
+<http://example.org/music-copyright#Genre> <http://www.w3.org/2000/01/rdf-schema#comment> "A category of musical composition"@en .
+<http://example.org/music-copyright#Performer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://xmlns.com/foaf/0.1/Person> .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#hasComposer> <http://example.org/music-copyright/data/creator_david> .
+<http://example.org/music-copyright#Performer> <http://www.w3.org/2000/01/rdf-schema#comment> "A person who performs a musical work"@en .
+<http://example.org/music-copyright/data/lyricist_iu> <http://example.org/music-copyright#name> "이지은"@ko .
+<http://example.org/music-copyright/data/performer_iu> <http://example.org/music-copyright#stageName> "아이유" .
+<http://example.org/music-copyright#stageName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/music-copyright/data/performer_iu> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Performer> .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#createdDate> "2021-03-25"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/performer_cover_artist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Performer> .
+<http://example.org/music-copyright/data/performer_bts> <http://schema.org/member> "SUGA" .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#title> "Dynamite" .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#hasLyricist> <http://example.org/music-copyright/data/lyricist_iu> .
+<http://example.org/music-copyright#duration> <http://www.w3.org/2000/01/rdf-schema#label> "duration"@en .
+<http://example.org/music-copyright/data/creator_jehwi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Composer> .
+<http://example.org/music-copyright#createdDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright#hasRightsHolder> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/creator_david> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Composer> .
+<http://example.org/music-copyright#isCoverOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright#licensedTo> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#License> .
+<http://example.org/music-copyright/data/license_sync> <http://example.org/music-copyright#validFrom> "2024-03-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright> <http://purl.org/dc/terms/created> "2024-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/rec_lilac_original> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright#validFrom> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#License> .
+<http://example.org/music-copyright#licenseType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#License> .
+<http://example.org/music-copyright/data/komca> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#CopyrightCollectiveSociety> .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#iswcCode> "T-567.890.123-4" .
+<http://example.org/music-copyright#title> <http://www.w3.org/2000/01/rdf-schema#label> "제목"@ko .
+<http://example.org/music-copyright/data/performer_bigbang> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Performer> .
+<http://example.org/music-copyright/data/rec_celebrity_original> <http://example.org/music-copyright#duration> "PT3M14S"^^<http://www.w3.org/2001/XMLSchema#duration> .
+<http://example.org/music-copyright/data/lyricist_bang> <http://xmlns.com/foaf/0.1/name> "방시혁" .
+<http://example.org/music-copyright#hasPerformer> <http://www.w3.org/2000/01/rdf-schema#label> "has performer"@en .
+<http://example.org/music-copyright/data/lyricist_jessica> <http://example.org/music-copyright#stageName> "Jessica Agombar" .
+<http://example.org/music-copyright#isCoverOf> <http://www.w3.org/2000/01/rdf-schema#label> "is cover of"@en .
+<http://example.org/music-copyright#Creator> <http://www.w3.org/2000/01/rdf-schema#comment> "음악 저작물을 창작한 사람 (작곡가, 작사가)"@ko .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#hasLicense> <http://example.org/music-copyright/data/license_broadcast> .
+<http://example.org/music-copyright/data/performer_bts> <http://example.org/music-copyright#name> "방탄소년단"@ko .
+<http://example.org/music-copyright#isRemakeOf> <http://www.w3.org/2000/01/rdf-schema#label> "is remake of"@en .
+<http://example.org/music-copyright/data/creator_iu_composer> <http://example.org/music-copyright#name> "이지은"@ko .
+<http://example.org/music-copyright#stageName> <http://www.w3.org/2000/01/rdf-schema#label> "예명"@ko .
+<http://example.org/music-copyright/data/lyricist_iu> <http://example.org/music-copyright#stageName> "아이유" .
+<http://example.org/music-copyright/data/rec_nightletter_cover> <http://example.org/music-copyright#releaseDate> "2023-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#createdDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright/data/license_sync> <http://example.org/music-copyright#name> "영상 동기화 라이선스"@ko .
+<http://example.org/music-copyright#licenseType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/music-copyright#hasGenre> <http://www.w3.org/2000/01/rdf-schema#label> "has genre"@en .
+<http://example.org/music-copyright#validUntil> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/work_celebrity> <http://example.org/music-copyright#hasRightsHolder> <http://example.org/music-copyright/data/rh_celebrity_1> .
+<http://example.org/music-copyright/data/work_lilac> <http://example.org/music-copyright#iswcCode> "T-345.678.901-2" .
+<http://example.org/music-copyright#hasCreator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright#hasLyricist> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#MusicalWork> .
+<http://example.org/music-copyright#sharePercentage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/rec_nightletter_original> <http://example.org/music-copyright#isrcCode> "KRA491700002" .
+<http://example.org/music-copyright/data/performer_iu> <http://xmlns.com/foaf/0.1/name> "이지은" .
+<http://example.org/music-copyright/data/license_streaming> <http://example.org/music-copyright#validFrom> "2024-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#createdDate> <http://www.w3.org/2000/01/rdf-schema#label> "created date"@en .
+<http://example.org/music-copyright#Lyricist> <http://www.w3.org/2000/01/rdf-schema#label> "작사가"@ko .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#titleKorean> "봄날"@ko .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#hasComposer> <http://example.org/music-copyright/data/creator_pdogg> .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#hasLicense> <http://example.org/music-copyright/data/license_sync> .
+<http://example.org/music-copyright/data/fkmp> <http://example.org/music-copyright#name> "Federation of Korean Music Performers"@en .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#hasComposer> <http://example.org/music-copyright/data/creator_bang> .
+<http://example.org/music-copyright#Ballad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Genre> .
+<http://example.org/music-copyright#licensedTo> <http://www.w3.org/2000/01/rdf-schema#label> "licensed to"@en .
+<http://example.org/music-copyright#CopyrightCollectiveSociety> <http://www.w3.org/2000/01/rdf-schema#comment> "An organization that manages copyrights on behalf of rights holders"@en .
+<http://example.org/music-copyright#hasRightsHolder> <http://www.w3.org/2000/01/rdf-schema#label> "has rights holder"@en .
+<http://example.org/music-copyright/data/creator_iu_composer> <http://example.org/music-copyright#stageName> "아이유" .
+<http://example.org/music-copyright#Composer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://example.org/music-copyright#Creator> .
+<http://example.org/music-copyright#recordingOf> <http://www.w3.org/2000/01/rdf-schema#label> "recording of"@en .
+<http://example.org/music-copyright/data/rec_lilac_original> <http://example.org/music-copyright#releaseDate> "2021-03-25"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/rec_lilac_original> <http://example.org/music-copyright#title> "라일락 (LILAC)" .
+<http://example.org/music-copyright> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://example.org/music-copyright#titleKorean> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/license_streaming> <http://example.org/music-copyright#licensedTo> <http://example.org/music-copyright/data/license_streaming_licensee> .
+<http://example.org/music-copyright#iswcCode> <http://www.w3.org/2000/01/rdf-schema#label> "ISWC 코드"@ko .
+<http://example.org/music-copyright#Performer> <http://www.w3.org/2000/01/rdf-schema#label> "실연자"@ko .
+<http://example.org/music-copyright#releaseDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright#HipHop> <http://www.w3.org/2000/01/rdf-schema#label> "힙합"@ko .
+<http://example.org/music-copyright#RightsHolder> <http://www.w3.org/2000/01/rdf-schema#comment> "음악 저작물의 저작권을 보유한 주체"@ko .
+<http://example.org/music-copyright#sharePercentage> <http://www.w3.org/2000/01/rdf-schema#comment> "The percentage share of copyright ownership"@en .
+<http://example.org/music-copyright/data/creator_jonghoon> <http://example.org/music-copyright#stageName> "이종훈" .
+<http://example.org/music-copyright/data/creator_bang> <http://example.org/music-copyright#name> "방시혁"@ko .
+<http://example.org/music-copyright/data/creator_pdogg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Composer> .
+<http://example.org/music-copyright#validUntil> <http://www.w3.org/2000/01/rdf-schema#label> "valid until"@en .
+<http://example.org/music-copyright#sharePercentage> <http://www.w3.org/2000/01/rdf-schema#label> "지분율"@ko .
+<http://example.org/music-copyright#isrcCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#hasLyricist> <http://example.org/music-copyright/data/lyricist_jessica> .
+<http://example.org/music-copyright/data/license_broadcast> <http://example.org/music-copyright#licenseType> "broadcast" .
+<http://example.org/music-copyright#Dance> <http://www.w3.org/2000/01/rdf-schema#label> "댄스"@ko .
+<http://example.org/music-copyright#hasGenre> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/music-copyright#Genre> .
+<http://example.org/music-copyright/data/performer_bts> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/fkmp> .
+<http://example.org/music-copyright#Lyricist> <http://www.w3.org/2000/01/rdf-schema#label> "Lyricist"@en .
+<http://example.org/music-copyright/data/rec_celebrity_original> <http://example.org/music-copyright#isrcCode> "KRA492100002" .
+<http://example.org/music-copyright/data/rec_dynamite_original> <http://example.org/music-copyright#hasPerformer> <http://example.org/music-copyright/data/performer_bts> .
+<http://example.org/music-copyright/data/license_broadcast> <http://example.org/music-copyright#validFrom> "2024-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright/data/rh_lilac_1> <http://example.org/music-copyright#sharePercentage> "100.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/music-copyright/data/license_streaming_licensee> <http://example.org/music-copyright#name> "Spotify Korea" .
+<http://example.org/music-copyright#hasLyricist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/music-copyright/data/rh_lilac_1> <http://example.org/music-copyright#name> "EDAM Entertainment" .
+<http://example.org/music-copyright/data/work_nightletter> <http://example.org/music-copyright#hasRightsHolder> <http://example.org/music-copyright/data/rh_nightletter_1> .
+<http://example.org/music-copyright/data/work_springday> <http://example.org/music-copyright#iswcCode> "T-234.567.890-1" .
+<http://example.org/music-copyright/data/rec_nightletter_cover> <http://example.org/music-copyright#title> "밤편지 (Cover)" .
+<http://example.org/music-copyright/data/creator_bang> <http://example.org/music-copyright#managedBy> <http://example.org/music-copyright/data/komca> .
+<http://example.org/music-copyright/data/rec_lilac_original> <http://example.org/music-copyright#duration> "PT3M34S"^^<http://www.w3.org/2001/XMLSchema#duration> .
+<http://example.org/music-copyright#managedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates which organization manages the rights"@en .
+<http://example.org/music-copyright/data/work_dynamite> <http://example.org/music-copyright#createdDate> "2020-08-21"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/music-copyright#Dance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/music-copyright#Genre> .
+_:n4bd2ef38ab234296a7799f182f4f9124b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://example.org/music-copyright#recordingOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/music-copyright#Recording> .
+<http://example.org/music-copyright/data/performer_bts> <http://schema.org/member> "RM" .
+<http://example.org/music-copyright#isrcCode> <http://www.w3.org/2000/01/rdf-schema#comment> "International Standard Recording Code"@en .
+<http://example.org/music-copyright#Lyricist> <http://www.w3.org/2000/01/rdf-schema#comment> "A person who writes lyrics"@en .
+<http://example.org/music-copyright#name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright#royaltyRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/music-copyright#MusicalWork> <http://www.w3.org/2000/01/rdf-schema#label> "Musical Work"@en .
+<http://example.org/music-copyright#hasCreator> <http://www.w3.org/2000/01/rdf-schema#label> "저작자"@ko .

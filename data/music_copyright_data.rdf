@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:foaf="http://xmlns.com/foaf/0.1/"
+   xmlns:music="http://example.org/music-copyright#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:schema1="http://schema.org/"
+>
+  <rdf:Description rdf:about="http://example.org/music-copyright#hasCreator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has creator</rdfs:label>
+    <rdfs:label xml:lang="ko">저작자</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#Creator"/>
+    <rdfs:comment xml:lang="en">Relates a musical work to its creator</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#managedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">managed by</rdfs:label>
+    <rdfs:label xml:lang="ko">관리 단체</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#RightsHolder"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#Organization"/>
+    <rdfs:comment xml:lang="en">Indicates which organization manages the rights</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#hasPerformer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has performer</rdfs:label>
+    <rdfs:label xml:lang="ko">실연자</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#Recording"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#Performer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/work_lilac">
+    <rdf:type rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <music:title>LILAC</music:title>
+    <music:titleKorean xml:lang="ko">라일락</music:titleKorean>
+    <music:iswcCode>T-345.678.901-2</music:iswcCode>
+    <music:createdDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-03-25</music:createdDate>
+    <music:hasGenre rdf:resource="http://example.org/music-copyright#KPop"/>
+    <music:hasComposer rdf:resource="http://example.org/music-copyright/data/creator_iu_composer"/>
+    <music:hasComposer rdf:resource="http://example.org/music-copyright/data/creator_jonghoon"/>
+    <music:hasLyricist rdf:resource="http://example.org/music-copyright/data/lyricist_iu"/>
+    <music:hasRightsHolder rdf:resource="http://example.org/music-copyright/data/rh_lilac_1"/>
+    <music:hasLicense rdf:resource="http://example.org/music-copyright/data/license_streaming"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Organization</rdfs:label>
+    <rdfs:label xml:lang="ko">기관</rdfs:label>
+    <rdfs:comment xml:lang="en">An organization related to music copyright management</rdfs:comment>
+    <rdfs:comment xml:lang="ko">음악 저작권 관리 관련 기관</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#titleKorean">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">Korean title</rdfs:label>
+    <rdfs:label xml:lang="ko">한글 제목</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/music-copyright#title"/>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/license_broadcast">
+    <rdf:type rdf:resource="http://example.org/music-copyright#License"/>
+    <music:licenseType>broadcast</music:licenseType>
+    <music:name xml:lang="ko">방송 사용 라이선스</music:name>
+    <music:validFrom rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-01</music:validFrom>
+    <music:validUntil rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-30</music:validUntil>
+    <music:royaltyRate rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.03</music:royaltyRate>
+    <music:licensedTo rdf:resource="http://example.org/music-copyright/data/license_broadcast_licensee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#Lyricist">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Lyricist</rdfs:label>
+    <rdfs:label xml:lang="ko">작사가</rdfs:label>
+    <rdfs:comment xml:lang="en">A person who writes lyrics</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/music-copyright#Creator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rh_springday_1">
+    <rdf:type rdf:resource="http://example.org/music-copyright#RightsHolder"/>
+    <music:name>Big Hit Music</music:name>
+    <music:sharePercentage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100.0</music:sharePercentage>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/work_nightletter">
+    <rdf:type rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <music:title>Through the Night</music:title>
+    <music:titleKorean xml:lang="ko">밤편지</music:titleKorean>
+    <music:iswcCode>T-567.890.123-4</music:iswcCode>
+    <music:createdDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-03-24</music:createdDate>
+    <music:hasGenre rdf:resource="http://example.org/music-copyright#Ballad"/>
+    <music:hasComposer rdf:resource="http://example.org/music-copyright/data/creator_jehwi"/>
+    <music:hasComposer rdf:resource="http://example.org/music-copyright/data/creator_iu_composer"/>
+    <music:hasLyricist rdf:resource="http://example.org/music-copyright/data/lyricist_iu"/>
+    <music:hasRightsHolder rdf:resource="http://example.org/music-copyright/data/rh_nightletter_1"/>
+    <music:hasLicense rdf:resource="http://example.org/music-copyright/data/license_streaming"/>
+    <music:hasLicense rdf:resource="http://example.org/music-copyright/data/license_broadcast"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n4bd2ef38ab234296a7799f182f4f9124b4">
+    <rdf:first rdf:resource="http://example.org/music-copyright#Organization"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/work_celebrity">
+    <rdf:type rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <music:title>Celebrity</music:title>
+    <music:titleKorean xml:lang="ko">셀러브리티</music:titleKorean>
+    <music:iswcCode>T-456.789.012-3</music:iswcCode>
+    <music:createdDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-01-27</music:createdDate>
+    <music:hasGenre rdf:resource="http://example.org/music-copyright#KPop"/>
+    <music:hasComposer rdf:resource="http://example.org/music-copyright/data/creator_iu_composer"/>
+    <music:hasComposer rdf:resource="http://example.org/music-copyright/data/creator_jonghoon"/>
+    <music:hasLyricist rdf:resource="http://example.org/music-copyright/data/lyricist_iu"/>
+    <music:hasRightsHolder rdf:resource="http://example.org/music-copyright/data/rh_celebrity_1"/>
+    <music:hasLicense rdf:resource="http://example.org/music-copyright/data/license_streaming"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#hasRightsHolder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has rights holder</rdfs:label>
+    <rdfs:label xml:lang="ko">저작권자</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#RightsHolder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">Music Copyright Ontology</rdfs:label>
+    <rdfs:label xml:lang="ko">음악저작권 온톨로지</rdfs:label>
+    <rdfs:comment xml:lang="en">An ontology for representing music copyright information</rdfs:comment>
+    <rdfs:comment xml:lang="ko">음악 저작권 정보를 표현하기 위한 온톨로지</rdfs:comment>
+    <owl:versionInfo>1.0.0</owl:versionInfo>
+    <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-01</dcterms:created>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#Creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Creator</rdfs:label>
+    <rdfs:label xml:lang="ko">저작자</rdfs:label>
+    <rdfs:comment xml:lang="en">A person who created a musical work (composer, lyricist)</rdfs:comment>
+    <rdfs:comment xml:lang="ko">음악 저작물을 창작한 사람 (작곡가, 작사가)</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/creator_david">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Composer"/>
+    <music:name xml:lang="ko">David Stewart</music:name>
+    <music:stageName>David Stewart</music:stageName>
+    <foaf:name>David Stewart</foaf:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#hasLicense">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has license</rdfs:label>
+    <rdfs:label xml:lang="ko">라이선스</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#License"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/performer_cover_artist">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Performer"/>
+    <music:name xml:lang="ko">김커버</music:name>
+    <music:stageName>커버가수</music:stageName>
+    <foaf:name>김커버</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/fkmp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/license_streaming">
+    <rdf:type rdf:resource="http://example.org/music-copyright#License"/>
+    <music:licenseType>streaming</music:licenseType>
+    <music:name xml:lang="ko">디지털 스트리밍 라이선스</music:name>
+    <music:validFrom rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-01</music:validFrom>
+    <music:validUntil rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-12-31</music:validUntil>
+    <music:royaltyRate rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.065</music:royaltyRate>
+    <music:licensedTo rdf:resource="http://example.org/music-copyright/data/license_streaming_licensee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rec_springday_original">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Recording"/>
+    <music:title>봄날 (Spring Day)</music:title>
+    <music:isrcCode>KRA491700001</music:isrcCode>
+    <music:releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-02-13</music:releaseDate>
+    <music:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#duration">PT4M34S</music:duration>
+    <music:recordingOf rdf:resource="http://example.org/music-copyright/data/work_springday"/>
+    <music:hasPerformer rdf:resource="http://example.org/music-copyright/data/performer_bts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rec_springday_cover">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Recording"/>
+    <music:title>봄날 (Cover)</music:title>
+    <music:isrcCode>KRA492300001</music:isrcCode>
+    <music:releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-02-13</music:releaseDate>
+    <music:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#duration">PT4M40S</music:duration>
+    <music:recordingOf rdf:resource="http://example.org/music-copyright/data/work_springday"/>
+    <music:hasPerformer rdf:resource="http://example.org/music-copyright/data/performer_taeyeon"/>
+    <music:isCoverOf rdf:resource="http://example.org/music-copyright/data/rec_springday_original"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#licensedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">licensed to</rdfs:label>
+    <rdfs:label xml:lang="ko">라이선스 허여 대상</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#License"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#hasComposer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has composer</rdfs:label>
+    <rdfs:label xml:lang="ko">작곡가</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/music-copyright#hasCreator"/>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#Composer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rh_dynamite_1">
+    <rdf:type rdf:resource="http://example.org/music-copyright#RightsHolder"/>
+    <music:name>Big Hit Music</music:name>
+    <music:sharePercentage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50.0</music:sharePercentage>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#recordingOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">recording of</rdfs:label>
+    <rdfs:label xml:lang="ko">원곡</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#Recording"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:comment xml:lang="en">Relates a recording to its original musical work</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rh_celebrity_1">
+    <rdf:type rdf:resource="http://example.org/music-copyright#RightsHolder"/>
+    <music:name>EDAM Entertainment</music:name>
+    <music:sharePercentage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100.0</music:sharePercentage>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/performer_taeyeon">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Performer"/>
+    <music:name xml:lang="ko">김태연</music:name>
+    <music:stageName>태연</music:stageName>
+    <foaf:name>김태연</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/fkmp"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n4bd2ef38ab234296a7799f182f4f9124b3">
+    <rdf:first rdf:resource="http://example.org/music-copyright#Performer"/>
+    <rdf:rest rdf:nodeID="n4bd2ef38ab234296a7799f182f4f9124b4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rec_celebrity_original">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Recording"/>
+    <music:title>Celebrity</music:title>
+    <music:isrcCode>KRA492100002</music:isrcCode>
+    <music:releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-01-27</music:releaseDate>
+    <music:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#duration">PT3M14S</music:duration>
+    <music:recordingOf rdf:resource="http://example.org/music-copyright/data/work_celebrity"/>
+    <music:hasPerformer rdf:resource="http://example.org/music-copyright/data/performer_iu"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#Performer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Performer</rdfs:label>
+    <rdfs:label xml:lang="ko">실연자</rdfs:label>
+    <rdfs:comment xml:lang="en">A person who performs a musical work</rdfs:comment>
+    <rdfs:comment xml:lang="ko">음악 저작물을 실연하는 사람 (가수, 연주자)</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/fkmp">
+    <rdf:type rdf:resource="http://example.org/music-copyright#CopyrightCollectiveSociety"/>
+    <music:name xml:lang="ko">한국음악실연자연합회</music:name>
+    <music:name xml:lang="en">Federation of Korean Music Performers</music:name>
+    <rdfs:label>FKMP</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#KPop">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Genre"/>
+    <rdfs:label xml:lang="en">K-Pop</rdfs:label>
+    <rdfs:label xml:lang="ko">케이팝</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/work_dynamite">
+    <rdf:type rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <music:title>Dynamite</music:title>
+    <music:titleKorean xml:lang="ko">다이너마이트</music:titleKorean>
+    <music:iswcCode>T-123.456.789-0</music:iswcCode>
+    <music:createdDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2020-08-21</music:createdDate>
+    <music:hasGenre rdf:resource="http://example.org/music-copyright#KPop"/>
+    <music:hasComposer rdf:resource="http://example.org/music-copyright/data/creator_david"/>
+    <music:hasLyricist rdf:resource="http://example.org/music-copyright/data/lyricist_jessica"/>
+    <music:hasRightsHolder rdf:resource="http://example.org/music-copyright/data/rh_dynamite_1"/>
+    <music:hasRightsHolder rdf:resource="http://example.org/music-copyright/data/rh_dynamite_2"/>
+    <music:hasLicense rdf:resource="http://example.org/music-copyright/data/license_streaming"/>
+    <music:hasLicense rdf:resource="http://example.org/music-copyright/data/license_sync"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/komca">
+    <rdf:type rdf:resource="http://example.org/music-copyright#CopyrightCollectiveSociety"/>
+    <music:name xml:lang="ko">한국음악저작권협회</music:name>
+    <music:name xml:lang="en">Korea Music Copyright Association</music:name>
+    <rdfs:label>KOMCA</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/performer_bts">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Performer"/>
+    <music:name xml:lang="ko">방탄소년단</music:name>
+    <music:stageName>BTS</music:stageName>
+    <foaf:name>방탄소년단</foaf:name>
+    <schema1:member>RM</schema1:member>
+    <schema1:member>Jin</schema1:member>
+    <schema1:member>SUGA</schema1:member>
+    <schema1:member>j-hope</schema1:member>
+    <schema1:member>Jimin</schema1:member>
+    <schema1:member>V</schema1:member>
+    <schema1:member>Jung Kook</schema1:member>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/fkmp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rec_nightletter_original">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Recording"/>
+    <music:title>밤편지 (Through the Night)</music:title>
+    <music:isrcCode>KRA491700002</music:isrcCode>
+    <music:releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-03-24</music:releaseDate>
+    <music:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#duration">PT4M25S</music:duration>
+    <music:recordingOf rdf:resource="http://example.org/music-copyright/data/work_nightletter"/>
+    <music:hasPerformer rdf:resource="http://example.org/music-copyright/data/performer_iu"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rec_dynamite_original">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Recording"/>
+    <music:title>Dynamite</music:title>
+    <music:isrcCode>KRA492000001</music:isrcCode>
+    <music:releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2020-08-21</music:releaseDate>
+    <music:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#duration">PT3M19S</music:duration>
+    <music:recordingOf rdf:resource="http://example.org/music-copyright/data/work_dynamite"/>
+    <music:hasPerformer rdf:resource="http://example.org/music-copyright/data/performer_bts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#Recording">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Recording</rdfs:label>
+    <rdfs:label xml:lang="ko">음반/녹음물</rdfs:label>
+    <rdfs:comment xml:lang="en">A recorded performance of a musical work</rdfs:comment>
+    <rdfs:comment xml:lang="ko">음악 저작물의 녹음된 실연</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#CopyrightCollectiveSociety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Copyright Collective Society</rdfs:label>
+    <rdfs:label xml:lang="ko">저작권 신탁관리단체</rdfs:label>
+    <rdfs:comment xml:lang="en">An organization that manages copyrights on behalf of rights holders</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/music-copyright#Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n4bd2ef38ab234296a7799f182f4f9124b2">
+    <rdf:first rdf:resource="http://example.org/music-copyright#Creator"/>
+    <rdf:rest rdf:nodeID="n4bd2ef38ab234296a7799f182f4f9124b3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rh_dynamite_2">
+    <rdf:type rdf:resource="http://example.org/music-copyright#RightsHolder"/>
+    <music:name>Sony/ATV Music Publishing</music:name>
+    <music:sharePercentage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50.0</music:sharePercentage>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/lyricist_bang">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Lyricist"/>
+    <music:name xml:lang="ko">방시혁</music:name>
+    <music:stageName>방시혁</music:stageName>
+    <foaf:name>방시혁</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/komca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#Dance">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Genre"/>
+    <rdfs:label xml:lang="en">Dance</rdfs:label>
+    <rdfs:label xml:lang="ko">댄스</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#validFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">valid from</rdfs:label>
+    <rdfs:label xml:lang="ko">유효 시작일</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#License"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/license_sync">
+    <rdf:type rdf:resource="http://example.org/music-copyright#License"/>
+    <music:licenseType>sync</music:licenseType>
+    <music:name xml:lang="ko">영상 동기화 라이선스</music:name>
+    <music:validFrom rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-01</music:validFrom>
+    <music:validUntil rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-02-28</music:validUntil>
+    <music:royaltyRate rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1</music:royaltyRate>
+    <music:licensedTo rdf:resource="http://example.org/music-copyright/data/license_sync_licensee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/creator_jonghoon">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Composer"/>
+    <music:name xml:lang="ko">이종훈</music:name>
+    <music:stageName>이종훈</music:stageName>
+    <foaf:name>이종훈</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/komca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#isrcCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">ISRC code</rdfs:label>
+    <rdfs:label xml:lang="ko">ISRC 코드</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#Recording"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">International Standard Recording Code</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rec_nightletter_cover">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Recording"/>
+    <music:title>밤편지 (Cover)</music:title>
+    <music:isrcCode>KRA492300002</music:isrcCode>
+    <music:releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-03-24</music:releaseDate>
+    <music:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#duration">PT4M30S</music:duration>
+    <music:recordingOf rdf:resource="http://example.org/music-copyright/data/work_nightletter"/>
+    <music:hasPerformer rdf:resource="http://example.org/music-copyright/data/performer_cover_artist"/>
+    <music:isCoverOf rdf:resource="http://example.org/music-copyright/data/rec_nightletter_original"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/creator_bang">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Composer"/>
+    <music:name xml:lang="ko">방시혁</music:name>
+    <music:stageName>방시혁</music:stageName>
+    <foaf:name>방시혁</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/komca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#sharePercentage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">share percentage</rdfs:label>
+    <rdfs:label xml:lang="ko">지분율</rdfs:label>
+    <rdfs:comment xml:lang="en">The percentage share of copyright ownership</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/creator_jehwi">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Composer"/>
+    <music:name xml:lang="ko">제휘</music:name>
+    <music:stageName>제휘</music:stageName>
+    <foaf:name>제휘</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/komca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#iswcCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">ISWC code</rdfs:label>
+    <rdfs:label xml:lang="ko">ISWC 코드</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">International Standard Musical Work Code</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#Composer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Composer</rdfs:label>
+    <rdfs:label xml:lang="ko">작곡가</rdfs:label>
+    <rdfs:comment xml:lang="en">A person who composes music</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/music-copyright#Creator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/license_sync_licensee">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Organization"/>
+    <music:name>Samsung Electronics</music:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#royaltyRate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">royalty rate</rdfs:label>
+    <rdfs:label xml:lang="ko">저작권료율</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#License"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#Genre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Genre</rdfs:label>
+    <rdfs:label xml:lang="ko">장르</rdfs:label>
+    <rdfs:comment xml:lang="en">A category of musical composition</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#MusicalWork">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Musical Work</rdfs:label>
+    <rdfs:label xml:lang="ko">음악 저작물</rdfs:label>
+    <rdfs:comment xml:lang="en">A musical composition that is the subject of copyright</rdfs:comment>
+    <rdfs:comment xml:lang="ko">저작권의 대상이 되는 음악 작품</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#hasLyricist">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has lyricist</rdfs:label>
+    <rdfs:label xml:lang="ko">작사가</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/music-copyright#hasCreator"/>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#Lyricist"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#Ballad">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Genre"/>
+    <rdfs:label xml:lang="en">Ballad</rdfs:label>
+    <rdfs:label xml:lang="ko">발라드</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#isCoverOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">is cover of</rdfs:label>
+    <rdfs:label xml:lang="ko">커버 원곡</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#Recording"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#Recording"/>
+    <rdfs:comment xml:lang="en">Indicates this recording is a cover of another recording</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rh_nightletter_1">
+    <rdf:type rdf:resource="http://example.org/music-copyright#RightsHolder"/>
+    <music:name>EDAM Entertainment</music:name>
+    <music:sharePercentage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100.0</music:sharePercentage>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#duration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">duration</rdfs:label>
+    <rdfs:label xml:lang="ko">재생시간</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#Recording"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#duration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/performer_bigbang">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Performer"/>
+    <music:name xml:lang="ko">빅뱅</music:name>
+    <music:stageName>BIGBANG</music:stageName>
+    <foaf:name>빅뱅</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/fkmp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">name</rdfs:label>
+    <rdfs:label xml:lang="ko">이름</rdfs:label>
+    <rdfs:domain rdf:nodeID="n4bd2ef38ab234296a7799f182f4f9124b1"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/lyricist_jessica">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Lyricist"/>
+    <music:name xml:lang="ko">Jessica Agombar</music:name>
+    <music:stageName>Jessica Agombar</music:stageName>
+    <foaf:name>Jessica Agombar</foaf:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#isRemakeOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">is remake of</rdfs:label>
+    <rdfs:label xml:lang="ko">리메이크 원곡</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:comment xml:lang="en">Indicates this work is a remake of another work</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">title</rdfs:label>
+    <rdfs:label xml:lang="ko">제목</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#releaseDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">release date</rdfs:label>
+    <rdfs:label xml:lang="ko">발매일</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#Recording"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/work_springday">
+    <rdf:type rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <music:title>Spring Day</music:title>
+    <music:titleKorean xml:lang="ko">봄날</music:titleKorean>
+    <music:iswcCode>T-234.567.890-1</music:iswcCode>
+    <music:createdDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-02-13</music:createdDate>
+    <music:hasGenre rdf:resource="http://example.org/music-copyright#Ballad"/>
+    <music:hasComposer rdf:resource="http://example.org/music-copyright/data/creator_bang"/>
+    <music:hasComposer rdf:resource="http://example.org/music-copyright/data/creator_pdogg"/>
+    <music:hasLyricist rdf:resource="http://example.org/music-copyright/data/lyricist_bang"/>
+    <music:hasRightsHolder rdf:resource="http://example.org/music-copyright/data/rh_springday_1"/>
+    <music:hasLicense rdf:resource="http://example.org/music-copyright/data/license_streaming"/>
+    <music:hasLicense rdf:resource="http://example.org/music-copyright/data/license_broadcast"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/performer_iu">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Performer"/>
+    <music:name xml:lang="ko">이지은</music:name>
+    <music:stageName>아이유</music:stageName>
+    <foaf:name>이지은</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/fkmp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#License">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">License</rdfs:label>
+    <rdfs:label xml:lang="ko">이용허락</rdfs:label>
+    <rdfs:comment xml:lang="en">A license granting permission to use a musical work</rdfs:comment>
+    <rdfs:comment xml:lang="ko">음악 저작물의 이용을 허락하는 라이선스</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n4bd2ef38ab234296a7799f182f4f9124b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n4bd2ef38ab234296a7799f182f4f9124b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#HipHop">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Genre"/>
+    <rdfs:label xml:lang="en">Hip Hop</rdfs:label>
+    <rdfs:label xml:lang="ko">힙합</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#RightsHolder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Rights Holder</rdfs:label>
+    <rdfs:label xml:lang="ko">저작권자</rdfs:label>
+    <rdfs:comment xml:lang="en">An entity that holds the copyright to a musical work</rdfs:comment>
+    <rdfs:comment xml:lang="ko">음악 저작물의 저작권을 보유한 주체</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/creator_pdogg">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Composer"/>
+    <music:name xml:lang="ko">강효원</music:name>
+    <music:stageName>Pdogg</music:stageName>
+    <foaf:name>강효원</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/komca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/lyricist_iu">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Lyricist"/>
+    <music:name xml:lang="ko">이지은</music:name>
+    <music:stageName>아이유</music:stageName>
+    <foaf:name>이지은</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/komca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#validUntil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">valid until</rdfs:label>
+    <rdfs:label xml:lang="ko">유효 종료일</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#License"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#hasGenre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has genre</rdfs:label>
+    <rdfs:label xml:lang="ko">장르</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://example.org/music-copyright#Genre"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rh_lilac_1">
+    <rdf:type rdf:resource="http://example.org/music-copyright#RightsHolder"/>
+    <music:name>EDAM Entertainment</music:name>
+    <music:sharePercentage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100.0</music:sharePercentage>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#RnB">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Genre"/>
+    <rdfs:label xml:lang="en">R&amp;B</rdfs:label>
+    <rdfs:label xml:lang="ko">알앤비</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#licenseType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">license type</rdfs:label>
+    <rdfs:label xml:lang="ko">라이선스 유형</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#License"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/license_streaming_licensee">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Organization"/>
+    <music:name>Spotify Korea</music:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/rec_lilac_original">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Recording"/>
+    <music:title>라일락 (LILAC)</music:title>
+    <music:isrcCode>KRA492100001</music:isrcCode>
+    <music:releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-03-25</music:releaseDate>
+    <music:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#duration">PT3M34S</music:duration>
+    <music:recordingOf rdf:resource="http://example.org/music-copyright/data/work_lilac"/>
+    <music:hasPerformer rdf:resource="http://example.org/music-copyright/data/performer_iu"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/creator_iu_composer">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Composer"/>
+    <music:name xml:lang="ko">이지은</music:name>
+    <music:stageName>아이유</music:stageName>
+    <foaf:name>이지은</foaf:name>
+    <music:managedBy rdf:resource="http://example.org/music-copyright/data/komca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#stageName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">stage name</rdfs:label>
+    <rdfs:label xml:lang="ko">예명</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#Performer"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright/data/license_broadcast_licensee">
+    <rdf:type rdf:resource="http://example.org/music-copyright#Organization"/>
+    <music:name>KBS</music:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/music-copyright#createdDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">created date</rdfs:label>
+    <rdfs:label xml:lang="ko">창작일</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/music-copyright#MusicalWork"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+</rdf:RDF>

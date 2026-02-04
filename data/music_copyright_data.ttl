@@ -1,0 +1,550 @@
+@prefix data: <http://example.org/music-copyright/data/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix music: <http://example.org/music-copyright#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/music-copyright> a owl:Ontology ;
+    rdfs:label "Music Copyright Ontology"@en,
+        "음악저작권 온톨로지"@ko ;
+    dcterms:created "2024-01-01"^^xsd:date ;
+    rdfs:comment "An ontology for representing music copyright information"@en,
+        "음악 저작권 정보를 표현하기 위한 온톨로지"@ko ;
+    owl:versionInfo "1.0.0" .
+
+music:Dance a music:Genre ;
+    rdfs:label "Dance"@en,
+        "댄스"@ko .
+
+music:HipHop a music:Genre ;
+    rdfs:label "Hip Hop"@en,
+        "힙합"@ko .
+
+music:RnB a music:Genre ;
+    rdfs:label "R&B"@en,
+        "알앤비"@ko .
+
+music:createdDate a owl:DatatypeProperty ;
+    rdfs:label "created date"@en,
+        "창작일"@ko ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range xsd:date .
+
+music:duration a owl:DatatypeProperty ;
+    rdfs:label "duration"@en,
+        "재생시간"@ko ;
+    rdfs:domain music:Recording ;
+    rdfs:range xsd:duration .
+
+music:hasComposer a owl:ObjectProperty ;
+    rdfs:label "has composer"@en,
+        "작곡가"@ko ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range music:Composer ;
+    rdfs:subPropertyOf music:hasCreator .
+
+music:hasGenre a owl:ObjectProperty ;
+    rdfs:label "has genre"@en,
+        "장르"@ko ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range music:Genre .
+
+music:hasLicense a owl:ObjectProperty ;
+    rdfs:label "has license"@en,
+        "라이선스"@ko ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range music:License .
+
+music:hasLyricist a owl:ObjectProperty ;
+    rdfs:label "has lyricist"@en,
+        "작사가"@ko ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range music:Lyricist ;
+    rdfs:subPropertyOf music:hasCreator .
+
+music:hasPerformer a owl:ObjectProperty ;
+    rdfs:label "has performer"@en,
+        "실연자"@ko ;
+    rdfs:domain music:Recording ;
+    rdfs:range music:Performer .
+
+music:hasRightsHolder a owl:ObjectProperty ;
+    rdfs:label "has rights holder"@en,
+        "저작권자"@ko ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range music:RightsHolder .
+
+music:isCoverOf a owl:ObjectProperty ;
+    rdfs:label "is cover of"@en,
+        "커버 원곡"@ko ;
+    rdfs:comment "Indicates this recording is a cover of another recording"@en ;
+    rdfs:domain music:Recording ;
+    rdfs:range music:Recording .
+
+music:isRemakeOf a owl:ObjectProperty ;
+    rdfs:label "is remake of"@en,
+        "리메이크 원곡"@ko ;
+    rdfs:comment "Indicates this work is a remake of another work"@en ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range music:MusicalWork .
+
+music:isrcCode a owl:DatatypeProperty ;
+    rdfs:label "ISRC code"@en,
+        "ISRC 코드"@ko ;
+    rdfs:comment "International Standard Recording Code"@en ;
+    rdfs:domain music:Recording ;
+    rdfs:range xsd:string .
+
+music:iswcCode a owl:DatatypeProperty ;
+    rdfs:label "ISWC code"@en,
+        "ISWC 코드"@ko ;
+    rdfs:comment "International Standard Musical Work Code"@en ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range xsd:string .
+
+music:licenseType a owl:DatatypeProperty ;
+    rdfs:label "license type"@en,
+        "라이선스 유형"@ko ;
+    rdfs:domain music:License ;
+    rdfs:range xsd:string .
+
+music:licensedTo a owl:ObjectProperty ;
+    rdfs:label "licensed to"@en,
+        "라이선스 허여 대상"@ko ;
+    rdfs:domain music:License ;
+    rdfs:range music:Organization .
+
+music:managedBy a owl:ObjectProperty ;
+    rdfs:label "managed by"@en,
+        "관리 단체"@ko ;
+    rdfs:comment "Indicates which organization manages the rights"@en ;
+    rdfs:domain music:RightsHolder ;
+    rdfs:range music:Organization .
+
+music:name a owl:DatatypeProperty ;
+    rdfs:label "name"@en,
+        "이름"@ko ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( music:Creator music:Performer music:Organization ) ] ;
+    rdfs:range xsd:string .
+
+music:recordingOf a owl:ObjectProperty ;
+    rdfs:label "recording of"@en,
+        "원곡"@ko ;
+    rdfs:comment "Relates a recording to its original musical work"@en ;
+    rdfs:domain music:Recording ;
+    rdfs:range music:MusicalWork .
+
+music:releaseDate a owl:DatatypeProperty ;
+    rdfs:label "release date"@en,
+        "발매일"@ko ;
+    rdfs:domain music:Recording ;
+    rdfs:range xsd:date .
+
+music:royaltyRate a owl:DatatypeProperty ;
+    rdfs:label "royalty rate"@en,
+        "저작권료율"@ko ;
+    rdfs:domain music:License ;
+    rdfs:range xsd:decimal .
+
+music:sharePercentage a owl:DatatypeProperty ;
+    rdfs:label "share percentage"@en,
+        "지분율"@ko ;
+    rdfs:comment "The percentage share of copyright ownership"@en ;
+    rdfs:range xsd:decimal .
+
+music:stageName a owl:DatatypeProperty ;
+    rdfs:label "stage name"@en,
+        "예명"@ko ;
+    rdfs:domain music:Performer ;
+    rdfs:range xsd:string .
+
+music:titleKorean a owl:DatatypeProperty ;
+    rdfs:label "Korean title"@en,
+        "한글 제목"@ko ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf music:title .
+
+music:validFrom a owl:DatatypeProperty ;
+    rdfs:label "valid from"@en,
+        "유효 시작일"@ko ;
+    rdfs:domain music:License ;
+    rdfs:range xsd:date .
+
+music:validUntil a owl:DatatypeProperty ;
+    rdfs:label "valid until"@en,
+        "유효 종료일"@ko ;
+    rdfs:domain music:License ;
+    rdfs:range xsd:date .
+
+data:performer_bigbang a music:Performer ;
+    music:managedBy data:fkmp ;
+    music:name "빅뱅"@ko ;
+    music:stageName "BIGBANG" ;
+    foaf:name "빅뱅" .
+
+data:rec_celebrity_original a music:Recording ;
+    music:duration "PT3M14S"^^xsd:duration ;
+    music:hasPerformer data:performer_iu ;
+    music:isrcCode "KRA492100002" ;
+    music:recordingOf data:work_celebrity ;
+    music:releaseDate "2021-01-27"^^xsd:date ;
+    music:title "Celebrity" .
+
+data:rec_dynamite_original a music:Recording ;
+    music:duration "PT3M19S"^^xsd:duration ;
+    music:hasPerformer data:performer_bts ;
+    music:isrcCode "KRA492000001" ;
+    music:recordingOf data:work_dynamite ;
+    music:releaseDate "2020-08-21"^^xsd:date ;
+    music:title "Dynamite" .
+
+data:rec_lilac_original a music:Recording ;
+    music:duration "PT3M34S"^^xsd:duration ;
+    music:hasPerformer data:performer_iu ;
+    music:isrcCode "KRA492100001" ;
+    music:recordingOf data:work_lilac ;
+    music:releaseDate "2021-03-25"^^xsd:date ;
+    music:title "라일락 (LILAC)" .
+
+data:rec_nightletter_cover a music:Recording ;
+    music:duration "PT4M30S"^^xsd:duration ;
+    music:hasPerformer data:performer_cover_artist ;
+    music:isCoverOf data:rec_nightletter_original ;
+    music:isrcCode "KRA492300002" ;
+    music:recordingOf data:work_nightletter ;
+    music:releaseDate "2023-03-24"^^xsd:date ;
+    music:title "밤편지 (Cover)" .
+
+data:rec_springday_cover a music:Recording ;
+    music:duration "PT4M40S"^^xsd:duration ;
+    music:hasPerformer data:performer_taeyeon ;
+    music:isCoverOf data:rec_springday_original ;
+    music:isrcCode "KRA492300001" ;
+    music:recordingOf data:work_springday ;
+    music:releaseDate "2023-02-13"^^xsd:date ;
+    music:title "봄날 (Cover)" .
+
+music:title a owl:DatatypeProperty ;
+    rdfs:label "title"@en,
+        "제목"@ko ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range xsd:string .
+
+data:creator_bang a music:Composer ;
+    music:managedBy data:komca ;
+    music:name "방시혁"@ko ;
+    music:stageName "방시혁" ;
+    foaf:name "방시혁" .
+
+data:creator_david a music:Composer ;
+    music:name "David Stewart"@ko ;
+    music:stageName "David Stewart" ;
+    foaf:name "David Stewart" .
+
+data:creator_jehwi a music:Composer ;
+    music:managedBy data:komca ;
+    music:name "제휘"@ko ;
+    music:stageName "제휘" ;
+    foaf:name "제휘" .
+
+data:creator_pdogg a music:Composer ;
+    music:managedBy data:komca ;
+    music:name "강효원"@ko ;
+    music:stageName "Pdogg" ;
+    foaf:name "강효원" .
+
+data:license_broadcast_licensee a music:Organization ;
+    music:name "KBS" .
+
+data:license_streaming_licensee a music:Organization ;
+    music:name "Spotify Korea" .
+
+data:license_sync a music:License ;
+    music:licenseType "sync" ;
+    music:licensedTo data:license_sync_licensee ;
+    music:name "영상 동기화 라이선스"@ko ;
+    music:royaltyRate 0.1 ;
+    music:validFrom "2024-03-01"^^xsd:date ;
+    music:validUntil "2025-02-28"^^xsd:date .
+
+data:license_sync_licensee a music:Organization ;
+    music:name "Samsung Electronics" .
+
+data:lyricist_bang a music:Lyricist ;
+    music:managedBy data:komca ;
+    music:name "방시혁"@ko ;
+    music:stageName "방시혁" ;
+    foaf:name "방시혁" .
+
+data:lyricist_jessica a music:Lyricist ;
+    music:name "Jessica Agombar"@ko ;
+    music:stageName "Jessica Agombar" ;
+    foaf:name "Jessica Agombar" .
+
+data:performer_cover_artist a music:Performer ;
+    music:managedBy data:fkmp ;
+    music:name "김커버"@ko ;
+    music:stageName "커버가수" ;
+    foaf:name "김커버" .
+
+data:performer_taeyeon a music:Performer ;
+    music:managedBy data:fkmp ;
+    music:name "김태연"@ko ;
+    music:stageName "태연" ;
+    foaf:name "김태연" .
+
+data:rec_nightletter_original a music:Recording ;
+    music:duration "PT4M25S"^^xsd:duration ;
+    music:hasPerformer data:performer_iu ;
+    music:isrcCode "KRA491700002" ;
+    music:recordingOf data:work_nightletter ;
+    music:releaseDate "2017-03-24"^^xsd:date ;
+    music:title "밤편지 (Through the Night)" .
+
+data:rec_springday_original a music:Recording ;
+    music:duration "PT4M34S"^^xsd:duration ;
+    music:hasPerformer data:performer_bts ;
+    music:isrcCode "KRA491700001" ;
+    music:recordingOf data:work_springday ;
+    music:releaseDate "2017-02-13"^^xsd:date ;
+    music:title "봄날 (Spring Day)" .
+
+data:rh_celebrity_1 a music:RightsHolder ;
+    music:name "EDAM Entertainment" ;
+    music:sharePercentage 100.0 .
+
+data:rh_dynamite_1 a music:RightsHolder ;
+    music:name "Big Hit Music" ;
+    music:sharePercentage 50.0 .
+
+data:rh_dynamite_2 a music:RightsHolder ;
+    music:name "Sony/ATV Music Publishing" ;
+    music:sharePercentage 50.0 .
+
+data:rh_lilac_1 a music:RightsHolder ;
+    music:name "EDAM Entertainment" ;
+    music:sharePercentage 100.0 .
+
+data:rh_nightletter_1 a music:RightsHolder ;
+    music:name "EDAM Entertainment" ;
+    music:sharePercentage 100.0 .
+
+data:rh_springday_1 a music:RightsHolder ;
+    music:name "Big Hit Music" ;
+    music:sharePercentage 100.0 .
+
+data:work_celebrity a music:MusicalWork ;
+    music:createdDate "2021-01-27"^^xsd:date ;
+    music:hasComposer data:creator_iu_composer,
+        data:creator_jonghoon ;
+    music:hasGenre music:KPop ;
+    music:hasLicense data:license_streaming ;
+    music:hasLyricist data:lyricist_iu ;
+    music:hasRightsHolder data:rh_celebrity_1 ;
+    music:iswcCode "T-456.789.012-3" ;
+    music:title "Celebrity" ;
+    music:titleKorean "셀러브리티"@ko .
+
+data:work_dynamite a music:MusicalWork ;
+    music:createdDate "2020-08-21"^^xsd:date ;
+    music:hasComposer data:creator_david ;
+    music:hasGenre music:KPop ;
+    music:hasLicense data:license_streaming,
+        data:license_sync ;
+    music:hasLyricist data:lyricist_jessica ;
+    music:hasRightsHolder data:rh_dynamite_1,
+        data:rh_dynamite_2 ;
+    music:iswcCode "T-123.456.789-0" ;
+    music:title "Dynamite" ;
+    music:titleKorean "다이너마이트"@ko .
+
+data:work_lilac a music:MusicalWork ;
+    music:createdDate "2021-03-25"^^xsd:date ;
+    music:hasComposer data:creator_iu_composer,
+        data:creator_jonghoon ;
+    music:hasGenre music:KPop ;
+    music:hasLicense data:license_streaming ;
+    music:hasLyricist data:lyricist_iu ;
+    music:hasRightsHolder data:rh_lilac_1 ;
+    music:iswcCode "T-345.678.901-2" ;
+    music:title "LILAC" ;
+    music:titleKorean "라일락"@ko .
+
+music:Ballad a music:Genre ;
+    rdfs:label "Ballad"@en,
+        "발라드"@ko .
+
+music:CopyrightCollectiveSociety a owl:Class ;
+    rdfs:label "Copyright Collective Society"@en,
+        "저작권 신탁관리단체"@ko ;
+    rdfs:comment "An organization that manages copyrights on behalf of rights holders"@en ;
+    rdfs:subClassOf music:Organization .
+
+music:hasCreator a owl:ObjectProperty ;
+    rdfs:label "has creator"@en,
+        "저작자"@ko ;
+    rdfs:comment "Relates a musical work to its creator"@en ;
+    rdfs:domain music:MusicalWork ;
+    rdfs:range music:Creator .
+
+data:creator_jonghoon a music:Composer ;
+    music:managedBy data:komca ;
+    music:name "이종훈"@ko ;
+    music:stageName "이종훈" ;
+    foaf:name "이종훈" .
+
+data:license_broadcast a music:License ;
+    music:licenseType "broadcast" ;
+    music:licensedTo data:license_broadcast_licensee ;
+    music:name "방송 사용 라이선스"@ko ;
+    music:royaltyRate 0.03 ;
+    music:validFrom "2024-01-01"^^xsd:date ;
+    music:validUntil "2024-06-30"^^xsd:date .
+
+data:performer_bts a music:Performer ;
+    music:managedBy data:fkmp ;
+    music:name "방탄소년단"@ko ;
+    music:stageName "BTS" ;
+    schema1:member "Jimin",
+        "Jin",
+        "Jung Kook",
+        "RM",
+        "SUGA",
+        "V",
+        "j-hope" ;
+    foaf:name "방탄소년단" .
+
+data:work_nightletter a music:MusicalWork ;
+    music:createdDate "2017-03-24"^^xsd:date ;
+    music:hasComposer data:creator_iu_composer,
+        data:creator_jehwi ;
+    music:hasGenre music:Ballad ;
+    music:hasLicense data:license_broadcast,
+        data:license_streaming ;
+    music:hasLyricist data:lyricist_iu ;
+    music:hasRightsHolder data:rh_nightletter_1 ;
+    music:iswcCode "T-567.890.123-4" ;
+    music:title "Through the Night" ;
+    music:titleKorean "밤편지"@ko .
+
+data:work_springday a music:MusicalWork ;
+    music:createdDate "2017-02-13"^^xsd:date ;
+    music:hasComposer data:creator_bang,
+        data:creator_pdogg ;
+    music:hasGenre music:Ballad ;
+    music:hasLicense data:license_broadcast,
+        data:license_streaming ;
+    music:hasLyricist data:lyricist_bang ;
+    music:hasRightsHolder data:rh_springday_1 ;
+    music:iswcCode "T-234.567.890-1" ;
+    music:title "Spring Day" ;
+    music:titleKorean "봄날"@ko .
+
+music:KPop a music:Genre ;
+    rdfs:label "K-Pop"@en,
+        "케이팝"@ko .
+
+data:creator_iu_composer a music:Composer ;
+    music:managedBy data:komca ;
+    music:name "이지은"@ko ;
+    music:stageName "아이유" ;
+    foaf:name "이지은" .
+
+data:lyricist_iu a music:Lyricist ;
+    music:managedBy data:komca ;
+    music:name "이지은"@ko ;
+    music:stageName "아이유" ;
+    foaf:name "이지은" .
+
+data:performer_iu a music:Performer ;
+    music:managedBy data:fkmp ;
+    music:name "이지은"@ko ;
+    music:stageName "아이유" ;
+    foaf:name "이지은" .
+
+music:Creator a owl:Class ;
+    rdfs:label "Creator"@en,
+        "저작자"@ko ;
+    rdfs:comment "A person who created a musical work (composer, lyricist)"@en,
+        "음악 저작물을 창작한 사람 (작곡가, 작사가)"@ko ;
+    rdfs:subClassOf foaf:Person .
+
+music:Lyricist a owl:Class ;
+    rdfs:label "Lyricist"@en,
+        "작사가"@ko ;
+    rdfs:comment "A person who writes lyrics"@en ;
+    rdfs:subClassOf music:Creator .
+
+data:fkmp a music:CopyrightCollectiveSociety ;
+    rdfs:label "FKMP" ;
+    music:name "Federation of Korean Music Performers"@en,
+        "한국음악실연자연합회"@ko .
+
+data:license_streaming a music:License ;
+    music:licenseType "streaming" ;
+    music:licensedTo data:license_streaming_licensee ;
+    music:name "디지털 스트리밍 라이선스"@ko ;
+    music:royaltyRate 0.065 ;
+    music:validFrom "2024-01-01"^^xsd:date ;
+    music:validUntil "2024-12-31"^^xsd:date .
+
+music:Genre a owl:Class ;
+    rdfs:label "Genre"@en,
+        "장르"@ko ;
+    rdfs:comment "A category of musical composition"@en .
+
+music:Composer a owl:Class ;
+    rdfs:label "Composer"@en,
+        "작곡가"@ko ;
+    rdfs:comment "A person who composes music"@en ;
+    rdfs:subClassOf music:Creator .
+
+music:Organization a owl:Class ;
+    rdfs:label "Organization"@en,
+        "기관"@ko ;
+    rdfs:comment "An organization related to music copyright management"@en,
+        "음악 저작권 관리 관련 기관"@ko ;
+    rdfs:subClassOf foaf:Organization .
+
+data:komca a music:CopyrightCollectiveSociety ;
+    rdfs:label "KOMCA" ;
+    music:name "Korea Music Copyright Association"@en,
+        "한국음악저작권협회"@ko .
+
+music:Performer a owl:Class ;
+    rdfs:label "Performer"@en,
+        "실연자"@ko ;
+    rdfs:comment "A person who performs a musical work"@en,
+        "음악 저작물을 실연하는 사람 (가수, 연주자)"@ko ;
+    rdfs:subClassOf foaf:Person .
+
+music:RightsHolder a owl:Class ;
+    rdfs:label "Rights Holder"@en,
+        "저작권자"@ko ;
+    rdfs:comment "An entity that holds the copyright to a musical work"@en,
+        "음악 저작물의 저작권을 보유한 주체"@ko .
+
+music:License a owl:Class ;
+    rdfs:label "License"@en,
+        "이용허락"@ko ;
+    rdfs:comment "A license granting permission to use a musical work"@en,
+        "음악 저작물의 이용을 허락하는 라이선스"@ko .
+
+music:Recording a owl:Class ;
+    rdfs:label "Recording"@en,
+        "음반/녹음물"@ko ;
+    rdfs:comment "A recorded performance of a musical work"@en,
+        "음악 저작물의 녹음된 실연"@ko .
+
+music:MusicalWork a owl:Class ;
+    rdfs:label "Musical Work"@en,
+        "음악 저작물"@ko ;
+    rdfs:comment "A musical composition that is the subject of copyright"@en,
+        "저작권의 대상이 되는 음악 작품"@ko .
+

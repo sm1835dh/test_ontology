@@ -1,0 +1,50 @@
+
+@prefix music: <http://example.org/music-copyright#> .
+@prefix data: <http://example.org/music-copyright/data/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+# 오류 1: title 없는 MusicalWork
+data:invalid_work_no_title a music:MusicalWork ;
+    music:iswcCode "T-999.999.999-9" .
+
+# 오류 2: 잘못된 ISWC 형식
+data:invalid_work_bad_iswc a music:MusicalWork ;
+    music:title "Invalid ISWC Test" ;
+    music:iswcCode "INVALID-CODE" .
+
+# 오류 3: recordingOf 없는 Recording
+data:invalid_recording a music:Recording ;
+    music:title "Recording without work" ;
+    music:isrcCode "KRA492300099" .
+
+# 오류 4: 잘못된 ISRC 형식
+data:invalid_recording_bad_isrc a music:Recording ;
+    music:title "Bad ISRC Recording" ;
+    music:isrcCode "INVALID" ;
+    music:recordingOf data:work_dynamite .
+
+# 오류 5: 범위 밖 royaltyRate
+data:invalid_license a music:License ;
+    music:licenseType "streaming" ;
+    music:validFrom "2024-01-01"^^xsd:date ;
+    music:validUntil "2024-12-31"^^xsd:date ;
+    music:royaltyRate 1.5 .
+
+# 정상 데이터 (비교용)
+data:valid_work a music:MusicalWork ;
+    music:title "Valid Work" ;
+    music:iswcCode "T-111.222.333-4" ;
+    music:hasCreator data:valid_creator .
+
+data:valid_creator a music:Composer ;
+    music:name "Valid Composer" .
+
+data:valid_performer a music:Performer ;
+    music:name "Valid Performer" .
+
+data:valid_recording a music:Recording ;
+    music:title "Valid Recording" ;
+    music:isrcCode "KRA492300001" ;
+    music:recordingOf data:valid_work ;
+    music:hasPerformer data:valid_performer .

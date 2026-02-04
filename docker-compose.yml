@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  # Apache Jena Fuseki 서버
+  fuseki:
+    image: stain/jena-fuseki:latest
+    container_name: music-copyright-fuseki
+    ports:
+      - "3030:3030"
+    environment:
+      - ADMIN_PASSWORD=admin123
+      - JVM_ARGS=-Xmx2g
+    volumes:
+      - fuseki-data:/fuseki
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3030/$/ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    networks:
+      - music-copyright-network
+
+  # Python 애플리케이션
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: music-copyright-app
+    depends_on:
+      fuseki:
+        condition: service_healthy
+    environment:
+      - FUSEKI_HOST=localhost
+      - FUSEKI_PORT=3030
+      - FUSEKI_DATASET=music-copyright
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    networks:
+      - music-copyright-network
+
+  # Fuseki만 실행하는 서비스 (개발용)
+  fuseki-only:
+    image: stain/jena-fuseki:latest
+    container_name: music-copyright-fuseki-dev
+    ports:
+      - "3030:3030"
+    environment:
+      - ADMIN_PASSWORD=admin123
+      - JVM_ARGS=-Xmx2g
+    volumes:
+      - fuseki-data-dev:/fuseki
+    profiles:
+      - dev
+    networks:
+      - music-copyright-network
+
+volumes:
+  fuseki-data:
+  fuseki-data-dev:
+
+networks:
+  music-copyright-network:
+    driver: bridge
